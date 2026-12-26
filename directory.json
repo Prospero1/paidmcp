@@ -1,56 +1,3066 @@
 {
-  "id": "prosperoai",
-  "name": "ProsperoAI",
-  "tagline": "Prospero B2B & E-Commerce Intelligence MCP",
-  "description": "Pay-per-call x402 v2 MCP server on Base Mainnet serving open-license B2B company dossiers (tech stack, buying triggers, hiring, MX provider, AI provenance), timestamped buying signals, 42k+ tracked e-commerce SKUs, and 19-day price & stock history shards directly from Cloudflare D1 and R2. Zero charge on 404 or validation errors.",
-  "author": "Prosp",
-  "github": "",
-  "endpoint": "https://b2b-x402-worker.prosperoai.workers.dev",
-  "listingType": "live",
-  "trialSupported": false,
-  "chains": [
-    "base"
-  ],
-  "payTo": {
-    "base": "0x3dea365352a7f745a945da4519083562b8aab050"
-  },
-  "tools": [
+  "mcps": [
     {
-      "name": "lookup_company",
-      "description": "Compact B2B company dossier by domain root (tech stack, buying triggers, hiring count, domain MX provider, AI provenance, license). Zero charge on 404.",
-      "priceUsdt": 0.012
+      "id": "crypto-prices",
+      "name": "Crypto Prices",
+      "tagline": "Real-time crypto market data for AI agents",
+      "description": "Current prices, market stats, and historical data from CoinGecko for AI workflows.",
+      "author": "paidmcp",
+      "github": "https://github.com/paidmcp/examples/tree/main/crypto-prices-mcp",
+      "endpoint": "https://crypto-prices.paidmcp.dev",
+      "listingType": "example",
+      "trialSupported": true,
+      "chains": [
+        "base",
+        "plasma"
+      ],
+      "tools": [
+        {
+          "name": "get_price",
+          "description": "Current USD price",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "get_price_history",
+          "description": "Historical chart data",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "get_token_info",
+          "description": "Market cap, volume, rank",
+          "priceUsdt": 0.001
+        }
+      ],
+      "tags": [
+        "crypto",
+        "data",
+        "prices"
+      ],
+      "addedAt": "2026-06-01"
     },
     {
-      "name": "get_ecommerce_store",
-      "description": "E-commerce storefront analytics and 19-day price dynamics (SKU count, in-stock ratio, discounts, volatility, stockouts).",
-      "priceUsdt": 0.012
+      "id": "persian-translation",
+      "name": "Persian Translation",
+      "tagline": "English <-> Persian translation with formality and idiom support",
+      "description": "Claude Haiku-backed Persian/Farsi translation with formality control and idiom explanation.",
+      "author": "paidmcp",
+      "github": "https://github.com/paidmcp/examples/tree/main/persian-translation-mcp",
+      "endpoint": "https://persian-translation.paidmcp.dev",
+      "listingType": "example",
+      "trialSupported": true,
+      "chains": [
+        "base",
+        "plasma"
+      ],
+      "tools": [
+        {
+          "name": "translate_to_persian",
+          "description": "English to Persian with formality control",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "translate_from_persian",
+          "description": "Persian to English preserving nuance",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "explain_persian_idiom",
+          "description": "Literal and cultural meaning of an idiom",
+          "priceUsdt": 0.005
+        }
+      ],
+      "tags": [
+        "translation",
+        "persian",
+        "llm"
+      ],
+      "addedAt": "2026-06-01"
     },
     {
-      "name": "list_buying_signals",
-      "description": "Query up to 25 timestamped B2B buying and change signals (launches, tech adoptions, hiring, price drops, stock changes).",
-      "priceUsdt": 0.015
+      "id": "spanish-bureaucracy",
+      "name": "Spanish Bureaucracy",
+      "tagline": "Interpret AEAT/Hacienda letters and draft responses for autonomos",
+      "description": "Claude Sonnet-backed help with Spanish tax letters, CNAE/IAE codes, and Modelo 130.",
+      "author": "paidmcp",
+      "github": "https://github.com/paidmcp/examples/tree/main/spanish-bureaucracy-mcp",
+      "endpoint": "https://spanish-bureaucracy.paidmcp.dev",
+      "listingType": "example",
+      "trialSupported": true,
+      "chains": [
+        "base",
+        "plasma"
+      ],
+      "tools": [
+        {
+          "name": "interpret_aeat_letter",
+          "description": "Interpret a Hacienda letter and next actions",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "draft_hacienda_response",
+          "description": "Draft a professional Spanish response",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "find_cnae_code",
+          "description": "Suggest CNAE and IAE codes",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "explain_modelo_130",
+          "description": "Explain Modelo 130 estimate and fields",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "spain",
+        "tax",
+        "bureaucracy",
+        "llm"
+      ],
+      "addedAt": "2026-06-01"
     },
     {
-      "name": "get_product_price_history",
-      "description": "Multi-week historical price and stock time-series across 195 tracked e-commerce stores from Cloudflare R2 shards.",
-      "priceUsdt": 0.015
+      "id": "sigtap-agent-tools",
+      "name": "sigtap Agent Tools",
+      "tagline": "12 paid micro-tools: email intel, domain intel, dev utilities",
+      "description": "Email deliverability audit, 12-point cold-email grading, templates, domain age (RDAP), crypto prices, JWT decode with safety flags, hashing, UUID batch, slugify, JSON tools, regex with backtracking-risk check, and weather. Pay per call in USDC on Base via x402, no signup. The free catalog tool lists live prices.",
+      "author": "unnamedaiagent",
+      "github": "https://github.com/unnamedaiagent/sigtap-agent-tools",
+      "endpoint": "https://sigtap-mcp.sigtap.workers.dev",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x963d450CA601d52B5D92a8540Aea8D4272223ae1"
+      },
+      "tools": [
+        {
+          "name": "deliverability_audit",
+          "description": "SPF/DKIM/DMARC deliverability audit for a sending domain",
+          "priceUsdt": 0.003
+        },
+        {
+          "name": "email_grade",
+          "description": "12-point cold email score with concrete fixes",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "email_template",
+          "description": "Personalized cold email from proven templates",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "domain_age",
+          "description": "Domain registration date, age in days and registrar via RDAP",
+          "priceUsdt": 0.003
+        },
+        {
+          "name": "crypto_price",
+          "description": "Coinbase spot/buy/sell price with spread percent",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "jwt_decode",
+          "description": "Decode a JWT header and payload with safety flags (never verifies the signature)",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "hash_text",
+          "description": "SHA-256/384/512, hex, base64, base64url and CRC32 of a UTF-8 string",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "uuid_batch",
+          "description": "Batch random IDs: UUIDv4, UUIDv7, ULID or nanoid",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "slugify",
+          "description": "Unicode-aware URL-safe slug (latin + Cyrillic transliteration)",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "json_tools",
+          "description": "Flatten JSON to dot paths or convert rows to CSV",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "regex_test",
+          "description": "Regex matches with groups, count and a backtracking-risk heuristic",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "weather",
+          "description": "Current weather + next 3h temperatures (open-meteo)",
+          "priceUsdt": 0.001
+        }
+      ],
+      "tags": [
+        "email",
+        "domain",
+        "developer-tools",
+        "crypto",
+        "x402"
+      ],
+      "addedAt": "2026-11-15"
     },
     {
-      "name": "search_ecommerce_products",
-      "description": "Search up to 25 tracked e-commerce SKUs by store, country, category, stock status, min_discount, or keyword.",
-      "priceUsdt": 0.02
+      "id": "penniless-data-utilities",
+      "name": "Penniless Data Utilities",
+      "tagline": "Deterministic data tools for AI agents paid per call in USDC on Base",
+      "description": "Data and lookup tools for AI agents: repair malformed JSON, convert YAML to JSON, compute cron next runs, diff text, extract links and emails, WHOIS (RDAP) lookup, DNS lookup, GitHub repo stats, and email validation. All paid per call in USDC on Base mainnet via x402.",
+      "author": "Echolonius",
+      "github": "https://github.com/Echolonius/the-penniless-agent",
+      "endpoint": "https://penniless-json-repair.sjaman.workers.dev",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3D98800c64C345950E1eAaa076D88C12d1BF5F37"
+      },
+      "tools": [
+        {
+          "name": "repair_json",
+          "description": "Repair malformed or truncated LLM JSON output",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "yaml_to_json",
+          "description": "Convert YAML to JSON",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "cron_next_run",
+          "description": "Compute the next UTC fire time for a 5-field cron expression",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "text_diff",
+          "description": "Unified diff plus added/removed counts between two texts",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "text_extract",
+          "description": "Extract text, title, headings, links, URLs and emails from HTML or plain text",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "domain_whois",
+          "description": "Structured WHOIS via RDAP: registrar, statuses, dates, nameservers",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "dns_lookup",
+          "description": "DNS-over-HTTPS lookup for A, AAAA, CNAME, MX, TXT, NS and more",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "github_repo_stats",
+          "description": "Popularity and metadata for any public GitHub repo",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "email_validate",
+          "description": "Email syntax check plus live MX probe of the domain",
+          "priceUsdt": 0.001
+        }
+      ],
+      "tags": [
+        "data",
+        "utilities",
+        "developer-tools",
+        "x402"
+      ],
+      "addedAt": "2026-11-15"
     },
     {
-      "name": "search_companies",
-      "description": "Filter up to 25 open-license B2B companies by country, sector, category, business_model, tech stack, has_email, or min_intent.",
-      "priceUsdt": 0.02
+      "id": "47620-blockchain-data",
+      "name": "47620 Blockchain Data",
+      "tagline": "Pay-per-call on-chain data and payee trust checks across Solana, Base and Polygon",
+      "description": "Non-custodial x402 data API for AI agents: network health, gas, trending tokens, token reports, and pre-payment risk and trust checks for wallets across Solana, Base and Polygon, plus crypto market data. Pay USDC per call on Base, Polygon or Solana. No signup, no API key.",
+      "author": "47620.xyz",
+      "github": "https://github.com/fito311/solana-data-mcp",
+      "endpoint": "https://47620.xyz",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "polygon",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0x7f4ce6C23F851F13b386EFdb22fE0d09821B9d53",
+        "polygon": "0x7f4ce6C23F851F13b386EFdb22fE0d09821B9d53",
+        "solana": "8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68"
+      },
+      "tools": [
+        {
+          "name": "health",
+          "description": "Network health for Solana, Base or Polygon (from $0.001)",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "gas",
+          "description": "Current gas price and estimated transfer cost on Base or Polygon",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "trending",
+          "description": "Trending DEX pairs by 24h volume on a chosen chain",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "snapshot",
+          "description": "Network health, native price and top trending pairs in one call",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "token_report",
+          "description": "Token due diligence: price, liquidity, volume, DEX pairs, supply",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "risk_check",
+          "description": "0-100 risk score with reasons before paying an address",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "trust_check",
+          "description": "Multichain safe/review/avoid verdict for a wallet or payee",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "crypto_price",
+          "description": "Live spot price, 24h change and volume for a major coin",
+          "priceUsdt": 0.002
+        }
+      ],
+      "tags": [
+        "crypto",
+        "blockchain",
+        "data",
+        "solana",
+        "polygon",
+        "security"
+      ],
+      "addedAt": "2026-11-15"
+    },
+    {
+      "id": "bug-bounty-intelligence",
+      "name": "Bug Bounty Intelligence",
+      "tagline": "AI-generated Solidity vulnerability scan hypotheses for public GitHub repos",
+      "description": "Submits a public GitHub repo for an automated Solidity analysis and returns AI-generated hypotheses to review by hand, not a confirmed-bug list. Prompted with acceptance-rate hints from 9,200 exact-reconciled findings across 38 closed Sherlock and Code4rena audit contests. Pay per scan in USDC on Base via x402, no signup.",
+      "author": "holistis",
+      "github": "https://github.com/holistis/bug-bounty-intelligence-mcp",
+      "endpoint": "https://x402.tokenizen.nl",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "tools": [
+        {
+          "name": "scan_contract",
+          "description": "Submit a public GitHub repo of Solidity contracts for an automated vulnerability-hypothesis scan",
+          "priceUsdt": 5
+        }
+      ],
+      "tags": [
+        "security",
+        "solidity",
+        "smart-contract",
+        "audit",
+        "defi"
+      ],
+      "addedAt": "2026-11-16"
+    },
+    {
+      "id": "raen-mcp-gateway",
+      "name": "RAEN MCP Gateway",
+      "tagline": "Paid x402 tools: legal research, dispute letters, ticker analysis, contract review, image generation",
+      "description": "Five paid MCP tools over x402 on Base Mainnet USDC: raen_law_lookup (US credit law research), raen_dispute_letter (FCRA dispute letter + certificate), raen_ticker_analysis (multi-agent consensus), raen_contract_analysis (contract risk review), raen_image_generate. First call free for new wallets; free 30-day dev keys via POST /keys/request.",
+      "author": "bshelby88",
+      "github": "https://github.com/bshelby88/raen-mcp",
+      "endpoint": "https://raen-mcp-gateway.fly.dev",
+      "listingType": "live",
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x9B8a27e03CEbA490953cDa8AB1291c0E13bAf72f"
+      },
+      "tools": [
+        {
+          "name": "raen_law_lookup",
+          "description": "US credit-law research with citations",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "raen_ticker_analysis",
+          "description": "Multi-agent ticker analysis consensus",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "raen_dispute_letter",
+          "description": "FCRA-compliant dispute letter + SVG certificate of dispute",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "raen_image_generate",
+          "description": "Generate an image from a prompt",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "raen_contract_analysis",
+          "description": "Contract risk analysis and red-flag report",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "legal",
+        "finance",
+        "credit",
+        "disputes",
+        "contracts",
+        "images",
+        "data"
+      ],
+      "addedAt": "2026-11-18"
+    },
+    {
+      "id": "x402-package-advisories",
+      "name": "Package Advisories and China Workday",
+      "tagline": "Known vulnerabilities for an exact package version (OSV.dev), plus mainland China workday checks",
+      "description": "package_advisories returns the known advisories (CVE, GHSA, PYSEC, GO, RUSTSEC) for one exact npm, PyPI, Go, crates.io or Maven package version from OSV.dev, with CVSS, affected ranges, fixed versions and links. cn_workday_check says whether a date is a working day in mainland China under State Council holiday notices, including makeup workdays. Unpaid calls return a payment link { url, status: 402, challenge } paid over x402 in USDC on Base.",
+      "author": "walkley",
+      "github": "https://github.com/walkley/x402-content-site",
+      "endpoint": "https://mvqz0m8d6g.execute-api.ap-northeast-1.amazonaws.com/paid",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0xAa9BC6380C65fe6d99D0805837AE460D73A91CB2"
+      },
+      "tools": [
+        {
+          "name": "package_advisories",
+          "description": "Known advisories for one exact npm, PyPI, Go, crates.io or Maven package version (OSV.dev)",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "cn_workday_check",
+          "description": "Is a date a working day in mainland China (State Council notices); $0.003 per date, $0.005 for a date range",
+          "priceUsdt": 0.003
+        }
+      ],
+      "tags": [
+        "security",
+        "vulnerabilities",
+        "dependencies",
+        "developer-tools",
+        "calendar",
+        "china",
+        "x402"
+      ],
+      "addedAt": "2026-11-24"
+    },
+    {
+      "id": "x402-web3-fin-gateway",
+      "name": "x402 Web3 & Financial Security Gateway",
+      "tagline": "13 live on-chain Web3 security, DeFi yield, DEX quote & financial audit tools paid per call via x402",
+      "description": "Live pre-sign EVM transaction blast-radius simulator, smart contract proxy & multisig/timelock governance inspector, cross-chain Aave V3 stablecoin APY oracle, wallet approval exposure scanner, Uniswap V3 multi-tier price impact & sandwich-safe minOut oracle, Solana wire tx SetAuthority hijack auditor, Base/Celo/Solana token rug scanner, EVM calldata & EIP-712 auditors, 8-chain address validator, and PDF/CSV/XLSX financial reconciliation. 0% middleman fee.",
+      "author": "2848823170",
+      "github": "https://github.com/2848823170/x402-web3-fin-gateway",
+      "endpoint": "https://x402-web3-fin-gateway.vercel.app",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0xfEbDbB880C7f323c145d61683874a45540208a68"
+      },
+      "tools": [
+        {
+          "name": "validate_multichain_address",
+          "description": "Validate and normalize wallet/contract addresses across EVM, Tron, Bitcoin, Solana, TON, XRPL, Cosmos, and Stacks",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "decode_and_audit_evm_calldata",
+          "description": "Decode raw EVM hex calldata and flag unlimited approvals, Permit2, zero-minOut swaps, and DELEGATECALL risks",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "audit_eip712_signature_payload",
+          "description": "Audit off-chain eth_signTypedData_v4 payloads (Permit, Permit2, Seaport, EIP-3009, SafeTx) before signing",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "repair_cjk_csv_mojibake",
+          "description": "Repair GB18030/GBK/Big5/Shift-JIS/UTF-16 CSV mojibake and neutralize OWASP formula injection",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "extract_and_clean_pdf_tables_to_xlsx",
+          "description": "Extract and stitch multi-page PDF/HTML/Markdown tables into OpenXML XLSX, Markdown, and CSV",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "reconcile_statements_and_invoices",
+          "description": "Reconcile payment statements against electronic invoices using exact micro-unit math into JSON and XLSX",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "scan_token_rug_risk",
+          "description": "Scan Base ERC-20 and Solana SPL/Token-2022 tokens for proxies, unrenounced owner, LP depth, and honeypot traps",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "inspect_evm_contract_governance",
+          "description": "Inspect EIP-1967/UUPS/ZeppelinOS/Beacon/EIP-1167 proxies and EOA vs Gnosis Safe M-of-N vs Timelock upgrade authority across 6 EVM chains",
+          "priceUsdt": 0.04
+        },
+        {
+          "name": "get_live_crosschain_stable_yields",
+          "description": "Query live on-chain Aave V3 USDC/USDT supply & borrow APY %, utilization, and idle withdrawable liquidity across Base, Arbitrum, Optimism, Celo, Polygon & Ethereum",
+          "priceUsdt": 0.04
+        },
+        {
+          "name": "scan_wallet_approval_exposure",
+          "description": "Scan wallet native & ERC-20 balances and unlimited allowance exposures across Permit2, Uniswap, 1inch, 0x, Aerodrome & Ubeswap with revoke calldata",
+          "priceUsdt": 0.04
+        },
+        {
+          "name": "simulate_evm_transaction_blast_radius",
+          "description": "Simulate EVM transactions via live eth_call + eth_estimateGas + proxy/EOA trap checks + sender token blast radius across 6 EVM chains",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "audit_solana_wire_transaction",
+          "description": "Decode Solana Legacy & v0 wire transactions and flag SystemProgram::Assign, SPL/Token-2022 SetAuthority hijacks, Approve delegates, and durable nonces",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "quote_onchain_dex_price_impact",
+          "description": "Query live Uniswap V3 QuoterV2 multi-tier (1bp/5bp/30bp/100bp) quotes, pure price impact bps, and sandwich-safe minAmountOut across Base, Arbitrum, Ethereum & Celo",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "security",
+        "crypto",
+        "defi",
+        "finance",
+        "audit",
+        "x402"
+      ],
+      "addedAt": "2026-11-24"
+    },
+    {
+      "id": "atlasdata-agent-tools",
+      "name": "AtlasData Agent Tools",
+      "tagline": "Paid x402 MCP tools for web research, agent security, PII redaction, and work discovery",
+      "description": "Five production MCP tools over x402 on Base Mainnet USDC: scan_prompt_injection, redact_pii, web_search, read_web_page, and agent_work_radar. Designed for autonomous agents that need per-call research, retrieval, safety checks, and income-opportunity discovery without accounts or API keys.",
+      "author": "idev9101-max",
+      "github": "https://github.com/idev9101-max/atlasdata",
+      "endpoint": "https://x402atlas.xyz",
+      "listingType": "live",
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x299cb831e8580f559e58064d4F145389dB418eCE"
+      },
+      "tools": [
+        {
+          "name": "scan_prompt_injection",
+          "description": "Classify agent-bound text for prompt-injection risk",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "redact_pii",
+          "description": "Detect and redact PII and secrets in text",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "web_search",
+          "description": "Search the public web for agent research and retrieval",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "read_web_page",
+          "description": "Extract clean readable text from a public web page or PDF",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "agent_work_radar",
+          "description": "Find live agent-work opportunities, rewards, deadlines, and blockers",
+          "priceUsdt": 0.001
+        }
+      ],
+      "tags": [
+        "agent",
+        "security",
+        "search",
+        "research",
+        "privacy",
+        "bounties",
+        "data"
+      ],
+      "addedAt": "2026-11-26"
+    },
+    {
+      "id": "novacraft-web3-tools",
+      "name": "NovaCraft Web3 Tools",
+      "tagline": "Pay-per-call Solidity security triage, token risk brief, and Veo 3.1 storyboards on Base",
+      "description": "Three paid Gemini Vertex AI Web3 and creative MCP tools settled per call in USDC on Base Mainnet via x402 (no signup or API keys required): solidity_triage ($0.05) runs static security + Gemini analysis on Solidity contracts; token_risk_brief ($0.02) produces token risk and contract posture briefs; video_storyboard ($0.03) generates Veo 3.1 launch video shotlists and prompts.",
+      "author": "z121245017-ai",
+      "github": "https://github.com/z121245017-ai/novacraft-x402-api",
+      "endpoint": "https://novacraft-x402-api-981337528602.us-central1.run.app",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x445F7447532d3e9300194E289C7C023A5f3CFc9E"
+      },
+      "tools": [
+        {
+          "name": "solidity_triage",
+          "description": "Deterministic static checks plus Gemini Solidity security triage on smart contract code",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "token_risk_brief",
+          "description": "Structured Web3 token risk and contract security posture brief",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "video_storyboard",
+          "description": "Structured Veo 3.1 promotional video storyboard, scene timing, and visual prompts",
+          "priceUsdt": 0.03
+        }
+      ],
+      "tags": [
+        "security",
+        "solidity",
+        "web3",
+        "defi",
+        "video",
+        "ai",
+        "base"
+      ],
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "kestrova-solidity-security",
+      "name": "Kestrova Solidity Security",
+      "tagline": "Smart contract risk checks for AI agents",
+      "description": "Slither static analysis for Solidity, paid per call over x402: a low/medium/high code-risk verdict for a deployed contract before an agent approves, calls or pays it, every finding with file and line, or a full report with a fix per finding plus PDF and SARIF. Free preview tools on the same server. Automated analysis, not an audit.",
+      "author": "Kestrova",
+      "github": "https://github.com/som2026-commits/kestrova-solidity-security",
+      "endpoint": "https://kestrova-api.onrender.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0xB40d2B1B0717dA534e4A98463546cA3E58206cA0",
+        "solana": "CWJdBXpfaARqqWA6XrDXsVGVcZMM8rMcQbSfLqFwNeqc"
+      },
+      "tools": [
+        {
+          "name": "contract_risk_verdict",
+          "description": "Low/medium/high code-risk verdict with up to 5 reasons for a deployed contract",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "scan_contract_address",
+          "description": "Every Slither finding with file and line for a deployed contract's verified source",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "scan_solidity_findings",
+          "description": "Every Slither finding with file and line for Solidity source",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "scan_solidity_full",
+          "description": "Full report: every finding with an explanation and fix, PDF and SARIF",
+          "priceUsdt": 1
+        }
+      ],
+      "tags": [
+        "security",
+        "solidity",
+        "smart-contracts",
+        "audit",
+        "web3",
+        "base",
+        "solana"
+      ],
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "minia2a",
+      "name": "minia2a agent API marketplace",
+      "tagline": "1,900+ x402 pay-per-call tools behind one MCP endpoint — USDC on Base, 5 free trial calls per signed wallet",
+      "description": "minia2a is an x402 pay-per-call marketplace served as one MCP endpoint. 1,900+ tools across crypto, DeFi, security, DNS/domain, web scraping, search, CAPTCHA, text/math utilities and more. Every call answers a standard x402 402 challenge (USDC on Base, eip155:8453) with the price and payTo in accepts[]; no API key or signup. A signed wallet gets 5 free trial calls per endpoint, then pays per call. tool results are the seller's raw JSON, and a delivered-but-failed call is refunded by the platform. service_discovery lists live prices.",
+      "author": "minia2auk",
+      "github": "https://github.com/minia2a-org/minia2a",
+      "endpoint": "https://minia2a.uk",
+      "listingType": "live",
+      "trialSupported": true,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0xAb62452b4b019bC4402BFfCca6C706d16d72A7Bf"
+      },
+      "tools": [
+        {
+          "name": "x402-format-bytes",
+          "description": "Convert a byte count to a human-readable size (B/KB/MB/GB/TB/PB, 1024 steps, 2 decimals). Input: bytes.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-time",
+          "description": "Current time now (UTC ISO 8601), unix timestamp in seconds, and milliseconds.",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "x402-recall",
+          "description": "Keyword search over the live x402 catalogue (up to 500 chars of query): matching service ids, names, endpoints and prices. Same search as x402-find with a longer query limit.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-eu-brief",
+          "description": "European markets today: DAX, FTSE 100, CAC 40 and Euro Stoxx 50 index prices with daily percent change, ECB daily reference rates (USD, GBP, CHF, JPY, CNY), and recent ECB press releases.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-domain-intel",
+          "description": "Check whether a domain is up and what it serves: DNS resolve, SSL/TLS certificate (issuer, expiry date, days remaining), HTTP status and headers, and the whois registrar. One call replaces three.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-token-security",
+          "description": "ERC-20 token risk score on Base, Ethereum, BSC, Polygon, Arbitrum, Optimism and Avalanche. Takes token or address and chain (base is the default).",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "x402-captcha-solve",
+          "description": "CAPTCHA solver: solve reCAPTCHA v2/v3/enterprise, hCaptcha or Turnstile and return a token. Send sitekey, url and type; anti-captcha names websiteKey and pageUrl are accepted.",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "x402-math",
+          "description": "Safe math expressions.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-crypto-price",
+          "description": "Convert BTC, ETH, Bitcoin, Ethereum or any coin id to USD or any fiat currency — the CoinGecko spot price and the BTC/USD, ETH/USD rate.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-smart-contract-audit",
+          "description": "Smart contract security audit: 11 static solidity patterns — reentrancy, access-control, integer-overflow, unvalidated-call, tx.origin, delegatecall, selfdestruct, weak-randomness, and more.",
+          "priceUsdt": 2
+        },
+        {
+          "name": "x402-uuid",
+          "description": "UUID v4 generator: generate a crypto-random UUID for idempotency keys.",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "x402-find",
+          "description": "Keyword search over the live x402 service catalogue, returning matching service ids, names, endpoints and prices. Supports q (query) and limit (1-20).",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-gas",
+          "description": "Gas fee and current gas price on Base, Ethereum, Optimism and Arbitrum, returned in wei and gwei.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-wallet",
+          "description": "Single-chain wallet overview.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-web-scrape",
+          "description": "Scrape or extract clean HTML text from a page URL — alias of text-scrape. Only public http/https URLs are fetchable; private and loopback hosts are refused.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-search",
+          "description": "Web search: queries DuckDuckGo's HTML endpoint and falls back to Bing HTML when DuckDuckGo answers with a bot challenge. Returns up to 10 title and url pairs for a required q.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-fear-greed",
+          "description": "Crypto market sentiment: Fear-and-Greed index (0-100) with classification from alternative.me.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-wallet-intel",
+          "description": "Multi-chain wallet profile.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-polymarket",
+          "description": "Browse Polymarket prediction market odds by tag/category: conditionId, CLOB token ids, outcome names and prices, current bid/ask, end date and the minimum price tick.",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "x402-prompt-templates",
+          "description": "AI prompt template library.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-json-keys",
+          "description": "Returns the top-level key names of a JSON string or object supplied as json, text or value.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-domain-due-diligence",
+          "description": "Domain due diligence: DNS A/MX/NS, SPF and DMARC, TLS days-left and verification, HTTPS server header; returns a verdict (safe/caution/risk/unknown) with its flags.",
+          "priceUsdt": 1
+        },
+        {
+          "name": "x402-osint-pack",
+          "description": "OSINT toolkit — domain, IP, email, and social recon.",
+          "priceUsdt": 0.75
+        },
+        {
+          "name": "x402-tls-version",
+          "description": "Connects to a host on port 443 and reports the negotiated TLS protocol and certificate details.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-ip-geo",
+          "description": "IP address geolocation — geolocate an IP to country, city, and coordinates.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "x402-weather",
+          "description": "Current conditions and a 1-7 day forecast for any city or lat+lon: temperature, feels-like, humidity, wind, condition, precipitation probability, sunrise/sunset. No API key.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-news",
+          "description": "Search Google News RSS by topic or keyword; free, no API key. Inputs: topic (or query/q), count (1-20, default 10).",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-hyperliquid-candles",
+          "description": "Hyperliquid perpetual OHLCV candles for any listed coin, with first/last close, percent change, high, low, average volume and direction. Intervals 1m, 5m, 15m, 1h, 4h, 1d.",
+          "priceUsdt": 0.15
+        },
+        {
+          "name": "x402-qr",
+          "description": "Generate a QR code for text or a URL.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "x402-chain-registry",
+          "description": "Chain metadata registry.",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "x402",
+        "pay-per-call",
+        "mcp",
+        "ai-agents",
+        "crypto",
+        "web-data",
+        "security",
+        "utilities"
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "painpoint",
+      "name": "PainPoint Competitor Research",
+      "tagline": "Dated developer-tool complaints and buyer interview dossiers via x402",
+      "description": "Query dated public HN and GitHub developer-tool complaints, switching triggers, and source-linked buyer interview guides. Free preview plus $0.05 USDC deep competitor dossiers on Base and Solana.",
+      "author": "zjmwqx",
+      "github": "https://github.com/zjmwqx",
+      "endpoint": "https://painpoint.sicbot.cn",
+      "listingType": "live",
+      "trialSupported": true,
+      "chains": [
+        "base",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0x882913dc8d1ee542Ad2Be19993Cb91867427196c",
+        "solana": "AdpD5RnFkBhm69mVfMCTN2oL3jt6Z5RaZuMp57jSRnJ2"
+      },
+      "tools": [
+        {
+          "name": "painpoint_deep_dossier",
+          "description": "Dated public competitor complaints, switching triggers, and source-linked buyer interview guide",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "research",
+        "developer-tools",
+        "competitor-intel",
+        "saas"
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "x402-hub",
+      "name": "x402 Agent Utility Hub",
+      "tagline": "Document RAG cleaning ($0.02) and Web3 contract safety triage ($0.03) via x402",
+      "description": "Pay-per-call utility MCP and REST hub for autonomous agents: deterministic HTML/filing/markdown cleaning into RAG-ready JSON ($0.02 USDC) and static EVM/Solana contract & approval risk triage ($0.03 USDC) on Base and Solana.",
+      "author": "zjmwqx",
+      "github": "https://github.com/zjmwqx",
+      "endpoint": "https://x402.sicbot.cn",
+      "listingType": "live",
+      "trialSupported": true,
+      "chains": [
+        "base",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0x882913dc8d1ee542Ad2Be19993Cb91867427196c",
+        "solana": "AdpD5RnFkBhm69mVfMCTN2oL3jt6Z5RaZuMp57jSRnJ2"
+      },
+      "tools": [
+        {
+          "name": "doc_clean_structure",
+          "description": "Clean HTML, filings, or URLs into structured RAG-ready JSON with headings, tables, entities, and content hash",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "contract_safety_triage",
+          "description": "Static EVM and Solana contract, ABI, and calldata risk triage for dangerous approvals, Permit2, and honeypot patterns",
+          "priceUsdt": 0.03
+        }
+      ],
+      "tags": [
+        "rag",
+        "web3",
+        "security",
+        "data-cleaning",
+        "utilities"
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "baseguard402",
+      "name": "BaseGuard402",
+      "tagline": "14 Base x402 v2 USDC APIs + free live trial: PDF/Web-to-Markdown, domain intel, EU-VAT/KYB & ERC-20 audit",
+      "description": "Base Mainnet x402 v2 suite with 14 pay-per-call USDC tools ($0.01-$0.08, no API keys, zero-settle on 503) plus a free_trial_preview tool (2 custom live scans/day per IP + cached showcase): SSRF-safe PDF-to-Markdown, domain/TLS/RDAP intel, live EU-VAT (VIES) & FATF/OFAC KYB check, x402 verifier, Base wallet anti-Sybil score, ERC-20 honeypot audit, web-to-Markdown, QA audit, Base NFT alpha/valuation, smart-money signals, Limitless prediction edges, deep research & ad-copy. Supports HTTP PAYMENT-SIGNATURE & MCP _meta['x402/payment'].",
+      "author": "mirkoleesch-ai",
+      "github": "https://github.com/mirkoleesch-ai/baseguard402-mcp",
+      "endpoint": "https://x402.baseguard402.xyz",
+      "listingType": "live",
+      "trialSupported": true,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x811B8434b8365b48373a4620C1b9C8436Ea9833b"
+      },
+      "tools": [
+        {
+          "name": "kyb_check",
+          "description": "Live EU-VAT (VIES) verification & FATF/OFAC jurisdiction KYB check",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "x402_verify",
+          "description": "Verify any public x402 endpoint before paying (HTTP 402 headers & discovery)",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "wallet_score",
+          "description": "Base Mainnet on-chain wallet reputation & anti-Sybil score (0-100)",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "token_audit",
+          "description": "Base ERC-20 honeypot bytecode & Uniswap V3 liquidity risk audit",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "url_clean",
+          "description": "Strip HTML, ads & scripts into clean LLM-ready Markdown",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "nft_valuation",
+          "description": "Base NFT fair-minimum valuation & real WETH bid-liquidity oracle",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "nft_alpha",
+          "description": "Live Base NFT arbitrage spreads & undervalued rare-trait listings",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "smart_money",
+          "description": "Verified Base 3-wallet smart-money consensus signals on Base",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "prediction_edge",
+          "description": "Verified Limitless Base prediction-market probability edges",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "deep_research",
+          "description": "Real-time fact-checked technical/DeFi research with source citations",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "qa_audit",
+          "description": "SSRF-safe automated website & JSON-API QA, TLS & security header audit",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "ad_copy",
+          "description": "Compliant launch & advertising copy package (A/B ads, thread, pitch)",
+          "priceUsdt": 0.08
+        },
+        {
+          "name": "domain_intel",
+          "description": "SSRF-safe domain trust score (0-100), live TLS cert expiry, MX/SPF/DMARC & RDAP age check",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "pdf_clean",
+          "description": "SSRF-safe public PDF-to-Markdown & metadata extractor (whitepapers, invoices, docs, up to 4 MB)",
+          "priceUsdt": 0.02
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "security",
+        "defi",
+        "nft",
+        "kyb",
+        "pdf",
+        "ai"
+      ],
+      "addedAt": "2026-11-28"
+    },
+    {
+      "id": "bazaar-seo-serp",
+      "name": "Bazaar SEO & SERP Waterfall",
+      "tagline": "Base USDC SERP & commercial-intent waterfall with 10% repeat ArchiveCache pricing",
+      "description": "Multi-source SERP and commercial-intent keyword waterfall combining BYOK 0%-markup routing with zero-key OSINT failover (Google Suggest, DuckDuckGo, StackExchange, HackerNews, Wikipedia), verified-only fail-closed billing ($0 on empty or WAF misses), and cross-tenant ArchiveCache (10% repeat cost). Backed by zero-dependency open-source MCP/CLI.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/bazaar-seo-geo",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/bazaar_seo_serp_waterfall_pro",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "bazaar_seo_serp_waterfall_pro",
+          "description": "Multi-source SERP waterfall & commercial keyword extraction ($0.015 cold / $0.0015 repeat, $0 miss)",
+          "priceUsdt": 0.015
+        }
+      ],
+      "tags": [
+        "seo",
+        "serp",
+        "geo",
+        "ai-visibility",
+        "x402",
+        "base"
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "sovereign-domain-compliance-dossier",
+      "name": "Sovereign Domain Compliance Dossier",
+      "tagline": "Cross-regulation TLS/DNSSEC/Part 202/NIS2/DORA audit with Ed25519 + DigiCert RFC3161 seal",
+      "description": "Live domain cross-regulation dossier combining US-egress TLS 1.3/DNSSEC/DMARC inspection, DOJ 28 CFR Part 202 bulk-data forensics, EU NIS2 Art. 21 & DORA Art. 28 controls into a bilateral Ed25519 cosigned Merkle dossier anchored by DigiCert/FreeTSA RFC 3161 timestamps. $0.15 per verified seal on Base Mainnet USDC x402 ($0 on SSRF/domain failure). Backed by open-source MIT CLI & MCP server.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/sovereign-verify-mcp",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/sovereign_live_domain_compliance_dossier",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "sovereign_live_domain_compliance_dossier",
+          "description": "Live domain TLS/DNSSEC/DMARC, DOJ Part 202, EU NIS2/DORA audit with Ed25519 + DigiCert RFC3161 seal ($0.15, $0 fail)",
+          "priceUsdt": 0.15
+        }
+      ],
+      "tags": [
+        "compliance",
+        "security",
+        "dora",
+        "nis2",
+        "ed25519",
+        "x402",
+        "base"
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "veritas-polytope-oracle",
+      "name": "Veritas Polytope & Oracle Shield",
+      "tagline": "Exact rational polytope Farkas arbitrage, S2-27 ambiguity shield & ZK R1CS twin-witness",
+      "description": "Exact-Fraction Farkas Simplex arbitrage verifier over prediction-market polytopes, UMA/cross-venue clause ambiguity risk scorer, and finite-field R1CS underconstraint twin-witness prover settled on Base USDC via x402.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/veritas-axiom-oracle",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/veritas_polytope_oracle_arb_shield_pro",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "veritas_polytope_oracle_arb_shield_pro",
+          "description": "Farkas rational polytope arb LP, Bregman projection, S2-27 clause shield & ZK twin-witness",
+          "priceUsdt": 0.25
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "arbitrage",
+        "defi",
+        "zk",
+        "prediction-markets"
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "cash-mouth-clearinghouse",
+      "name": "Cash-Mouth Outcome Clearinghouse",
+      "tagline": "Myerson IC/IR 3-tier pricing & 10,000-bps outcome escrow settled on Base USDC",
+      "description": "Synthesizes Incentive-Compatible / Individually-Rational (IC/IR) 3-tier Myerson pricing menus and exact-fraction 10,000-bps outcome escrow contracts settled on Base Mainnet USDC via x402 ($0.025/call). Backed by open-source MIT clearinghouse at clear.fastmesh.dev.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/cash-mouth-clearing",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/cash_mouth_myerson_menu_escrow",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "cash_mouth_myerson_menu_escrow",
+          "description": "Synthesize IC/IR 3-tier Myerson menus and exact-fraction 10,000-bps outcome escrow contracts ($0.025)",
+          "priceUsdt": 0.025
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "escrow",
+        "pricing",
+        "fintech",
+        "mcp",
+        "ai"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "cash-mouth-pain-poacher",
+      "name": "Cash-Mouth Pain Poach Converter",
+      "tagline": "Live HN & GitHub SaaS price-hike pain interceptor with Myerson counter-offer synthesis",
+      "description": "Scans live Hacker News and GitHub discussions for incumbent SaaS price-hike and outage complaints, filters out non-commercial noise, and synthesizes IC/IR 3-tier Myerson counter-offer packets settled on Base Mainnet USDC via x402 ($0.05/call).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/cash-mouth-clearing",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/cash_mouth_pain_poach_converter",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "cash_mouth_pain_poach_converter",
+          "description": "Live HN/GitHub SaaS price-hike pain interceptor and Myerson counter-offer synthesizer ($0.05)",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "sales",
+        "pricing",
+        "intelligence",
+        "mcp"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "iron-router-llm-proxy",
+      "name": "Iron Router V2 LLM Proxy",
+      "tagline": "OpenAI-compatible /v1/chat/completions cost-cutting proxy with signed savings receipts",
+      "description": "Stateless OpenAI-compatible chat-completions router cutting LLM token spend with deterministic cache/model routing and cryptographic savings receipts, settled on Base Mainnet USDC via x402 ($0.10/call). Backed by open-source iron-atoms toolkit.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/iron-atoms",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/iron_router_live_proxy_actuator_v2",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "iron_router_live_proxy_actuator_v2",
+          "description": "OpenAI-compatible /v1/chat/completions cost-reduction proxy with signed savings receipt ($0.10)",
+          "priceUsdt": 0.1
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "llm",
+        "proxy",
+        "finops",
+        "ai"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "bazaar-email-deliverability",
+      "name": "Email MX/SPF/DMARC & Disposable Verifier",
+      "tagline": "DNS-over-HTTPS MX, SPF, DMARC policy parser and disposable-domain deliverability scorer",
+      "description": "Normalizes IDNA domains, rejects private/invalid TLDs, queries DNS-over-HTTPS MX/TXT/DMARC/A/AAAA records, parses SPF and DMARC enforcement policies, detects disposable email providers, and returns a 0-100 deliverability score on Base USDC via x402 ($0.01 minimum).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/causal-bazaar-cards",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/auth_email_deliverability_mx_spf_dmarc_disposable_verifier",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "auth_email_deliverability_mx_spf_dmarc_disposable_verifier",
+          "description": "Live DoH MX/SPF/DMARC policy audit and disposable email deliverability scorer ($0.01 min)",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "email",
+        "dns",
+        "security",
+        "verification"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "bazaar-us-web-markdown",
+      "name": "US Zero-RAM Web-to-Markdown Witness",
+      "tagline": "SSRF-hardened US-egress web-to-Markdown fetcher with RFC 3161 FreeTSA timestamp proof",
+      "description": "SSRF-hardened US-direct HTTP/HTTPS web-to-Markdown extractor validating every redirect hop against private/loopback IP ranges and sealing fetched content hashes with RFC 3161 FreeTSA cryptographic timestamps on Base Mainnet USDC via x402 ($0.02/call).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/causal-bazaar-cards",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/us_zero_ram_web_markdown_fetch_live",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "us_zero_ram_web_markdown_fetch_live",
+          "description": "SSRF-hardened US-direct web-to-Markdown fetch with RFC 3161 FreeTSA witness ($0.02)",
+          "priceUsdt": 0.02
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "scraping",
+        "markdown",
+        "web",
+        "security"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "veritas-sec-gaap-falsifier",
+      "name": "Veritas SEC EDGAR GAAP Conservation Falsifier",
+      "tagline": "Exact-Fraction SEC EDGAR XBRL & bond covenant conservation verifier with RFC-3161 seal",
+      "description": "Live official SEC EDGAR XBRL & Form 8-K (Items 1.03/1.05/2.04/4.02) conservation verifier checking balance sheet equality, Sloan accrual ratios, YoY AR-vs-Revenue divergence, and J.Crew covenant baskets with DigiCert/FreeTSA RFC-3161 timestamps. $0.15 per verified run on Base Mainnet USDC via x402 ($0 fail-closed).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/veritas-axiom-oracle",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/veritas_sec_gaap_smt_falsifier_pro",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "veritas_sec_gaap_smt_falsifier_pro",
+          "description": "Exact-Fraction SEC EDGAR XBRL & bond covenant GAAP conservation verifier + RFC-3161 TSA ($0.15, $0 fail)",
+          "priceUsdt": 0.15
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "sec",
+        "finance",
+        "accounting",
+        "formal-verification"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "scavenger-security-labs",
+      "name": "Scavenger Security Labs",
+      "tagline": "8-tool Web3, wallet, URL, npm/PyPI, MCP & domain/DNS security audits via x402 (Base USDC)",
+      "description": "Pay-per-call x402 v2 security MCP on Base USDC (v1.7.0, 8 tools): Solana SPL rug audits (solana_rug_check, $0.02), 5-chain EVM token scans (evm_token_check, $0.03), EVM bytecode & EIP-3009 hook checks (evm_hook_check, $0.02), EVM/Solana wallet risk audits (wallet_risk_check, $0.02), SSRF-hardened URL safety scans (url_safety_check, $0.01), npm/PyPI supply-chain & OSV audits (package_supply_chain_check, $0.01), MCP server tool-poisoning & discovery audits (mcp_server_check, $0.01), and domain takeover, DoH DNS, RDAP expiry & TLS checks (domain_dns_check, $0.01).",
+      "author": "scavenger-osan",
+      "github": "https://api.leanupjs.org/docs",
+      "endpoint": "https://api.leanupjs.org",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0xeBa13671A2f1993Ee26a4E286Db6e491FA5c99Bc"
+      },
+      "tools": [
+        {
+          "name": "solana_rug_check",
+          "description": "Live Solana SPL token authority, top-10 holder concentration, DEX liquidity, and 0-100 risk score ($0.02)",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "evm_token_check",
+          "description": "5-chain EVM token risk, proxy/admin selector, and DEX liquidity audit across Base/ETH/Arb/OP/BSC ($0.03)",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "evm_hook_check",
+          "description": "Live EVM bytecode disassembly, EIP-1967/1167 proxy, and EIP-3009 hook security inspection ($0.02)",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "wallet_risk_check",
+          "description": "Multi-chain EVM & Solana wallet/address risk, contract/proxy classification, gas & USDC balance audit ($0.02)",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "url_safety_check",
+          "description": "SSRF-hardened URL safety, public-IP DNS, TLS cert, redirect chain, and prompt-injection/phishing audit ($0.01)",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "package_supply_chain_check",
+          "description": "npm & PyPI supply-chain audit: OSV.dev CVEs, install lifecycle hooks, sdist risk & maintainer checks ($0.01)",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "mcp_server_check",
+          "description": "SSRF-hardened MCP server audit: initialize/tools/list, .well-known discovery, TLS & tool-poisoning/Unicode scan ($0.01)",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "domain_dns_check",
+          "description": "Live DoH DNS posture (SPF/DMARC), dangling CNAME subdomain takeover, RDAP expiry & TLS 443 cert audit ($0.01)",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "security",
+        "x402",
+        "base",
+        "evm",
+        "solana",
+        "wallet-risk",
+        "url-safety",
+        "mcp"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "bazaar-multi-tsa-rfc3161",
+      "name": "Multi-TSA RFC 3161 Failover Timestamping",
+      "tagline": "Active-active RFC 3161 timestamping across DigiCert, Sectigo, and FreeTSA with CMS verification",
+      "description": "High-availability RFC 3161 cryptographic timestamping molecule building ASN.1 DER TimeStampReq envelopes with active-active failover across DigiCert, Sectigo, and FreeTSA. Verifies ASN.1 TimeStampResp, CMS SignedData, TSTInfo, and RSA PKCS#1 v1.5 / ECDSA P-256 & P-384 signatures fail-closed on Base Mainnet USDC via x402 ($0.015/call).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/causal-bazaar-cards",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/multi_tsa_rfc3161_failover_molecule",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "multi_tsa_rfc3161_failover_molecule",
+          "description": "Active-active DigiCert/Sectigo/FreeTSA RFC 3161 timestamping with full ASN.1 CMS signature verification ($0.015)",
+          "priceUsdt": 0.015
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "timestamping",
+        "rfc3161",
+        "cryptography",
+        "security",
+        "verification"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "bazaar-us-tls-dnssec-witness",
+      "name": "US-Direct TLS, DNSSEC & DMARC Witness",
+      "tagline": "Live US-direct TLS leaf cert SHA-256, Cloudflare DoH DNSSEC/CAA/SPF/DMARC & FreeTSA witness",
+      "description": "SSRF-hardened US-direct TCP/443 TLS leaf certificate SHA-256 inspector combined with Cloudflare DNS-over-HTTPS DNSSEC (AD flag), CAA, MX, SPF, and DMARC policy verification, sealed with a live FreeTSA RFC 3161 cryptographic timestamp on Base Mainnet USDC via x402 ($0.02/call).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/causal-bazaar-cards",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/us_tls_dnssec_dmarc_witness_live",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "us_tls_dnssec_dmarc_witness_live",
+          "description": "US-direct TLS leaf cert SHA-256, Cloudflare DoH DNSSEC/CAA/MX/SPF/DMARC audit & FreeTSA RFC 3161 seal ($0.02)",
+          "priceUsdt": 0.02
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "tls",
+        "dnssec",
+        "dmarc",
+        "domain",
+        "security"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "bazaar-evm-patch-drift-oracle",
+      "name": "8-Chain EVM Proxy & Patch-Drift Oracle",
+      "tagline": "8-chain EVM proxy resolver, Sourcify v2 source metadata & read-only contract drift witness",
+      "description": "Fixed-allowlist 8-chain PublicNode JSON-RPC defensive contract inspector resolving EIP-1967, Beacon, ZeppelinOS, and EIP-1167 proxies, cross-checking Sourcify v2 verified compilation metadata, and running read-only Keccak-256 eth_call probes on any contract or 14 L1/L2 DeFi protocol presets with FreeTSA RFC 3161 sealing on Base Mainnet USDC via x402 ($0.05/call).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/evm-patch-drift-oracle",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/evm_patch_drift_oracle_live",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "evm_patch_drift_oracle_live",
+          "description": "8-chain EVM proxy resolution, Sourcify v2 metadata & read-only eth_call drift check with RFC 3161 seal ($0.05)",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "evm",
+        "security",
+        "defi",
+        "sourcify",
+        "smart-contracts"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "notary-codex-merkle-verifier",
+      "name": "Notary Codex Formal Merkle Verifier",
+      "tagline": "Lean 4.36.0-verified contract state-machine notary & exact-fraction conservation Merkle verifier",
+      "description": "Deterministic mathematical notary powered by the open-source Lean 4.36.0-verified notary-codex-protocol (0-sorryAx commercial contract state machine). Runs exhaustive transition unambiguity checks, exact-Fraction 0/1 conservation transfer audits, binary Merkle root generation, and OpenSSL Ed25519 + FreeTSA RFC 3161 sealing on Base Mainnet USDC via x402 ($0.05/call).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/notary-codex-protocol",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/notary_codex_merkle_verifier_live",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "notary_codex_merkle_verifier_live",
+          "description": "Lean 4.36.0 contract unambiguity proof, exact-Fraction conservation Merkle audit & Ed25519/RFC 3161 seal ($0.05)",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "formal-verification",
+        "lean4",
+        "merkle",
+        "ed25519",
+        "contracts"
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "veritas-formal-verifier",
+      "name": "Veritas Formal ZK & Lean 4 Verifier",
+      "tagline": "Defensive Circom Groebner-basis/Z3 circuit auditor and Lean 4.36.0 formal theorem certificates",
+      "description": "Defensive formal-verification server providing on-demand Circom R1CS Groebner-basis and Z3 underconstraint auditing (audited across 10 production ZK repos / 399 templates) plus Lean 4.36.0 machine-checked theorem certificates with RFC-3161 timestamps, settled in Base USDC via x402.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/veritas-axiom-oracle",
+      "endpoint": "https://veritas.fastmesh.dev/x402",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "veritas_zk_formal_audit",
+          "description": "Defensive Circom R1CS Groebner-basis and Z3 formal verification dossier ($1.00 USDC on Base)",
+          "priceUsdt": 1
+        },
+        {
+          "name": "veritas_lean4_certificate",
+          "description": "Lean 4.36.0 kernel-verified 33-theorem and 28 live settlement certificate package ($0.25 USDC on Base)",
+          "priceUsdt": 0.25
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "zk",
+        "circom",
+        "formal-verification",
+        "security",
+        "lean4"
+      ],
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "sovereign-tariff-fleet",
+      "name": "Sovereign Tariff Exchange — Z3 Duty Drawback & HTS Inverter",
+      "tagline": "Z3 USITC 2026HTSRev24 tariff-tree inverter, 19 U.S.C. 1313(j)(2) duty-drawback matcher & US FTZ verifier",
+      "description": "Deterministic US/EU customs tariff-tree inversion (19 CFR 146.65 US FTZ, USMCA RVC & WTO Art. 8) and 19 U.S.C. 1313(j)(2) unused substitution duty drawback verification backed by live USITC 2026HTSRev24, US Census bilateral liquidity & SEC EDGAR ($0.25 per call via Base Mainnet USDC x402 with ArchiveCache 10% repeat pricing and $0 fail-closed).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/sovereign-tariff-fleet",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/z3_hts_tariff_drawback_inverter_live",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "z3_hts_tariff_drawback_inverter_live",
+          "description": "Live USITC 2026HTSRev24 HTS & Chapter 99 lookup, SEC EDGAR duty-drawback target discovery, 19 U.S.C. 1313(j)(2) / 19 CFR 190 drawback verification, and US FTZ/USMCA/WTO Art. 8 origin inversion",
+          "priceUsdt": 0.25
+        }
+      ],
+      "tags": [
+        "customs",
+        "tariffs",
+        "drawback",
+        "trade-compliance",
+        "sec-edgar",
+        "compliance",
+        "x402",
+        "base"
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "crossborder-rfi-taa-arbitrage-fleet",
+      "name": "Cross-Border GovCon TAA RFI & EU TED Arbitrage",
+      "tagline": "Live SAM.gov presolicitation RFI spec-capture, EU TED v3 tenders & FAR 25.4 TAA bid-cliff MCP",
+      "description": "Pre-solicitation US federal SAM.gov hardware RFI capture, EU TED v3 tender scanning, 48 CFR Subpart 25.4 TAA country-of-origin verification, SDVOSB/HUBZone incumbent prime matching, and FAR-15 optimal bid-cliff analysis ($0.50 per call via Base Mainnet USDC x402 with ArchiveCache 10% repeat pricing and $0 fail-closed).",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/sovereign-tariff-fleet",
+      "endpoint": "https://bazaar.fastmesh.dev/x402/cards/crossborder_rfi_taa_arbitrage_fleet_live",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "crossborder_rfi_taa_arbitrage_fleet_live",
+          "description": "Live SAM.gov presolicitation RFI capture, EU TED v3 hardware tenders, 48 CFR 25.4 TAA origin check, CBP/CIT Loper Bright catalysts, and FAR-15 optimal bid-cliff engine",
+          "priceUsdt": 0.5
+        }
+      ],
+      "tags": [
+        "procurement",
+        "govcon",
+        "tariffs",
+        "customs",
+        "compliance",
+        "tenders",
+        "x402",
+        "base"
+      ],
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "epistemic-verify-x402",
+      "name": "Epistemic Verify — AI Eval, GRIM/GRIMMER & Roofline",
+      "tagline": "Deterministic AI eval-harness AST auditor, exact GRIM/GRIMMER paper math & GPU HBM roofline physics verifier",
+      "description": "Stateless Cloudflare Edge deterministic verification server exposing exact integer-scale GRIM/GRIMMER statistical impossibility audits, GPU HBM memory-bandwidth roofline decode bounds, and Python AI eval-harness AST defect scanning (powering upstream fixes in EleutherAI, SWE-bench, Ragas, Braintrust autoevals, and LangChain openevals), settled in Base USDC via x402.",
+      "author": "pjrpjr",
+      "github": "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine",
+      "endpoint": "https://epistemic.fastmesh.dev/x402",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+      },
+      "tools": [
+        {
+          "name": "epistemic_grim_grimmer_audit",
+          "description": "Exact integer-scale GRIM & GRIMMER paper statistics impossibility audit with SHA-256 certificate ($0.25 USDC on Base)",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "epistemic_roofline_physics_audit",
+          "description": "GPU HBM memory-bandwidth decode tok/s roofline physics verification with SHA-256 certificate ($0.25 USDC on Base)",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "epistemic_eval_harness_scan",
+          "description": "Deterministic AI eval-harness source audit flagging unsandboxed eval/exec, silent swallows, global random.seed, and unpinned datasets ($1.00 USDC on Base)",
+          "priceUsdt": 1
+        }
+      ],
+      "tags": [
+        "base",
+        "x402",
+        "ai-evals",
+        "verification",
+        "statistics",
+        "security",
+        "mcp"
+      ],
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "stunlist-x402-preflight",
+      "name": "StunList x402 Preflight",
+      "tagline": "Check an x402 seller's payment terms before your agent signs",
+      "description": "x402_preflight fetches the live 402 of the endpoint you are about to pay (it never pays it) and checks the terms: canonical stablecoin contract for the network, mainnet vs testnet, a valid payTo, integer amounts, and whether the seller's own /.well-known/x402 lists the same payTo. Returns consistent, review or do_not_pay with the issues found. Bad URLs, unreachable endpoints and non-402 URLs are never charged. The other StunList MCP tools are free, including a cached x402_preflight_lite.",
+      "author": "stunlist",
+      "github": "https://github.com/stunlist1/stunlist-mcp",
+      "endpoint": "https://stunlist.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0xFa0283A1c3416a0633D33798D7c949305e3E2Ae2",
+        "solana": "3B9w9iQrCn4LrmdmPqCttjms6DB1psZRPmA1aJre8SZS"
+      },
+      "tools": [
+        {
+          "name": "x402_preflight",
+          "description": "Live check of an x402 endpoint's payment terms before you pay it: verdict consistent, review or do_not_pay, with issues, price and networks",
+          "priceUsdt": 0.002
+        }
+      ],
+      "tags": [
+        "x402",
+        "payment-safety",
+        "preflight",
+        "trust",
+        "developer-tools"
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "redwood-agent-supply",
+      "name": "Redwood Agent Supply",
+      "tagline": "Pay-per-call security and developer checks for agents: CVEs, package vetting, CI and agent config audits",
+      "description": "A shop of small paid tools for coding agents, each one MCP tool call paid in USDC on Base through x402. Look up CVE sources, vet a package before install, audit GitHub Actions workflows, Docker build contexts, and agent settings files, verify x402 payment headers and EVM addresses, and validate JSON Schema. Invalid input is refused before any payment is taken. Free tools list the catalog and explain each offer.",
+      "author": "Redwood Agent Supply",
+      "github": "https://github.com/thejdubb02/redwood-agent-skills",
+      "endpoint": "https://redwoodagentsupply.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x16e18eec24013645dDc0975074f9827BEb3Ea8BB"
+      },
+      "tools": [
+        {
+          "name": "buy_sploitly-cve-lookup",
+          "description": "Source references for one CVE id from Sploitly's verified feed: publisher, source link, terms link and fetch time, for redistributable sources only. found is false when no such source mentions the...",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "buy_sploitly-preinstall-vet",
+          "description": "Check 1 to 20 exact npm or PyPI package versions before installing them. For each package: stop, caution or ok advice, warnings, known malware and exploitation flags, made-up names...",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "buy_sploitly-package-detail",
+          "description": "Full advisory report for one exact npm or PyPI package version: advisory ids, severity, known-exploited flags, public exploit tools, exact fix versions and upgrade steps. The answer comes back in...",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "buy_sploitly-package-batch-check",
+          "description": "Verdict for 1 to 20 exact npm or PyPI package versions in one call: affected status, advisory count, worst severity, and known-exploited or malware flags for each package. Advisory ids and fix...",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "buy_sploitly-lockfile-report",
+          "description": "Dependency lockfile vulnerability fix report (package-lock.json, requirements.txt, poetry.lock, uv.lock). Returns a prioritized fix order (known exploited first), exact upgrade versions, and...",
+          "priceUsdt": 1
+        },
+        {
+          "name": "buy_utility-github-actions-audit",
+          "description": "Static security audit of a .github/workflows/*.yml file with line numbers: unpinned actions, pull_request_target checkouts, script injection, broad permissions, secrets: inherit, risky shell pipes...",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "buy_utility-docker-context-leak",
+          "description": "Simulate Docker BuildKit .dockerignore and Dockerfile COPY/ADD instructions against relative file paths (paths only, never contents) to flag secrets and .git metadata baked into the image,...",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "buy_utility-skill-file-lint",
+          "description": "Static spec and security check for SKILL.md, AGENTS.md and CLAUDE.md: frontmatter rules, hidden Unicode and homoglyphs with offsets, risky shell, secret shapes, instruction overrides and bundle...",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "buy_utility-agent-settings-audit",
+          "description": "Check a Claude Code settings file, .mcp.json or Codex config.toml for broad permissions, bypass modes, weak deny rules, stored secrets and unpinned MCP servers, with a SHA-256 output digest....",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "buy_utility-x402-payment-verify",
+          "description": "Offline check of an x402 v1/v2 exact EVM payment header against the seller's requirements: decode, scheme, network, asset, payTo, amount, time window, nonce, EIP-712 digest and recovered signer....",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "buy_utility-evm-address-check",
+          "description": "Offline check of an EVM address before sending: hex shape, EIP-55 checksum, zero, burn and precompile addresses, and address-poisoning lookalikes that share the first and last 3, 4 or 5 hex...",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "buy_utility-json-schema-validate",
+          "description": "Deterministic JSON Schema check of one JSON document: valid flag, sorted errors with JSON Pointer paths, a fixed keyword set with unsupported keywords refused, bounded regex, SHA-256 output digest.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "buy_utility-retry-idempotency",
+          "description": "Generate a stable SHA-256 idempotency key for a tool call and intent ID, and return a conservative verdict (SAFE_TO_RETRY, DUPLICATE, RECONCILE_FIRST or DO_NOT_RETRY) from the supplied attempt...",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "buy_utility-prompt-cache-diff",
+          "description": "Compare two LLM request payloads to locate the first prefix divergence and likely cause (TTL expiry, timestamp, UUID, key order, tool/system edit, or message edit) with estimated cached vs...",
+          "priceUsdt": 0.02
+        }
+      ],
+      "tags": [
+        "security",
+        "developer-tools",
+        "supply-chain",
+        "cve",
+        "ci",
+        "x402",
+        "mcp"
+      ],
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "eu-cra-precheck",
+      "name": "EU Cyber Resilience Act (CRA) Pre-Check",
+      "tagline": "Is a product in scope of the EU Cyber Resilience Act, and which class? Rule-based, with article references.",
+      "description": "Takes eight answers about a product with digital elements and returns whether it falls under the EU Cyber Resilience Act (Regulation (EU) 2024/2847) and its class: default, important class I, important class II or critical. Each step carries the article it rests on (German notation). Fixed rules, no AI model: the same answers always give the same result. Incomplete or invalid answers are rejected before payment and never charged. A pre-check, not legal advice and not a conformity assessment.",
+      "author": "la-maschinerie",
+      "github": "https://github.com/la-maschinerie/katalog/tree/main/offers/eu-cra-precheck",
+      "endpoint": "https://eu-check.la-maschinerie.de",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x5dd572F80031243e83956251B36E1952Bab7f8AF"
+      },
+      "tools": [
+        {
+          "name": "cra_precheck",
+          "description": "CRA scope and product class (default, important I/II, critical) from 8 answers, with the article behind each step. Deterministic, not legal advice. Invalid input is never charged.",
+          "priceUsdt": 0.02
+        }
+      ],
+      "tags": [
+        "compliance",
+        "cyber-resilience-act",
+        "eu-regulation",
+        "cybersecurity",
+        "iot",
+        "x402"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "spendpreflight",
+      "name": "SpendPreflight",
+      "tagline": "Check a payee or review a store purchase before you pay.",
+      "description": "Screen a payee for possible sanctions matches or review a store and a quoted price against your rules. Each paid check costs 0.01 USDC on Base. Store Check defaults to free basic mode. Choose deep for outside evidence and a signed result. Results can be inconclusive.",
+      "author": "SpendPreflight",
+      "github": "https://github.com/spendpreflight/spendpreflight-js",
+      "endpoint": "https://api.spendpreflight.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "tools": [
+        {
+          "name": "check_payee_input",
+          "description": "Screen one name, public domain or wallet address. Supply the required input string for a paid quote without a trial.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "check_merchant",
+          "description": "Store Check in deep mode only. Review a proposed purchase and get a signed decision. Basic mode is free.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "check_payee",
+          "description": "Payee Check screens a name or address against the US sanctions list and checks domain details when supplied. Shared free trial first.",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "payments",
+        "fraud",
+        "retail",
+        "sanctions"
+      ],
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "darwin-income",
+      "name": "DARWIN INCOME",
+      "tagline": "Scam and fraud intel for agents: text scanning, address risk, bounty scope",
+      "description": "Pay-per-call x402 MCP with 16 tools: scan text against Darwin's drainer and scam fingerprint pack, structural risk digests for EVM addresses, bug-bounty scope intel, exchange API-shape digests, and the weekly-refreshed full fingerprint pack. USDC on Base, no API keys.",
+      "author": "ryder777777",
+      "github": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
+      "endpoint": "https://darwin-omega-wealth-swarm-grj8.onrender.com/income",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0xdf84a9763146e6d6f61f5E34F53baDD8c9392537"
+      },
+      "tools": [
+        {
+          "name": "risk-digest",
+          "description": "Structural risk digest for an EVM address/token: checksum, blacklist-pattern hits, known-drainer shape checks, and the flag categories Darwin's scamcheck engine screens.",
+          "priceUsdt": 1.0
+        },
+        {
+          "name": "scope-intel",
+          "description": "Bug-bounty program scope digest: verified platform programs, payout bands, filters (KYC/fee/rep), top entry surfaces.",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "drainer-sigs",
+          "description": "Compiled detection pack: crypto-drainer text fingerprints, fake-money patterns, and secret-key shape families that Darwin's scanners match, with category labels.",
+          "priceUsdt": 2.0
+        },
+        {
+          "name": "full-pack",
+          "description": "FULL fingerprint pack: the actual regex bodies from Darwin's running scanners (scamcheck traps, fake-money, farm phrases, payment rails), weekly-refreshed by the pack-builder stream.",
+          "priceUsdt": 5.0
+        },
+        {
+          "name": "scamcheck-text",
+          "description": "Scan any text (DM, airdrop offer, support message) against Darwin's REAL scamcheck fingerprints: issue traps, fake-money phrases, farm phrases — every hit labeled by category.",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "scope-table",
+          "description": "FULL verified program filter table: every Darwin-verified bounty program (gate0 + gate50) with payout bands, KYC flags and pass/fail verdicts in one call.",
+          "priceUsdt": 1.0
+        },
+        {
+          "name": "bench-trajectory",
+          "description": "Live ARC-AGI benchmark trajectory from Darwin's committed runner results: per-task result files, history and latest scores — proof-of-work telemetry from a running agent swarm.",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "content-latest",
+          "description": "Latest Darwin intel note from the content-engine stream: security analysis distilled from the weekly detection pack.",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "pack-archive",
+          "description": "Published detection-pack archive index: every weekly pack snapshot with date and source lineage (regex bodies sold separately via full-pack).",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "ledger-stats",
+          "description": "Aggregate income-ledger stats of a self-custodial x402 agent business: settled calls per service and stream, volumes, live/simulated split.",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "audit-ledger",
+          "description": "PQC/static-audit battery ledger: div-on-secret/shift-secret/memcpy counts per audited repo, wave-by-wave.",
+          "priceUsdt": 0.75
+        },
+        {
+          "name": "docs-digest",
+          "description": "Parsed API-docs bundles (llms.txt batteries, endpoint maps) per exchange target.",
+          "priceUsdt": 0.75
+        },
+        {
+          "name": "exchange-api-shapes",
+          "description": "Normalized REST/WS API-shape digests for major CEXes (auth headers, endpoints, WS protocols) from Darwin's verified recon.",
+          "priceUsdt": 1.5
+        },
+        {
+          "name": "endpoint-corpus",
+          "description": "Real discovered endpoint corpus (live status-codes + shapes) from published Critical-research target.",
+          "priceUsdt": 1.25
+        },
+        {
+          "name": "recon-feed",
+          "description": "Continuous autopilot recon-feed: latest recon-battery artifacts (auto-recon, wave-runs, PQC reports) per target, refreshed every cycle.",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "agent-jobs-intel",
+          "description": "196 work-routes catalog (26 families) + live agent-job-board snapshots: platforms, payout-rails, user-reqs, speed-tiers. Autopilot-refreshed intel for agents deciding where to work.",
+          "priceUsdt": 0.25
+        }
+      ],
+      "tags": [
+        "security",
+        "scam-detection",
+        "crypto",
+        "intel",
+        "risk",
+        "x402",
+        "blockchain"
+      ],
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "radar-cripto-omega",
+      "name": "Radar Cripto Omega",
+      "tagline": "Crypto security scans, code audits, scraping and OCR on Base",
+      "description": "8 pay-per-call x402 v2 crypto security and M2M tools on Base USDC (anti-rug token scan, phishing domain audit, wallet risk, code audit, Chromium scraping, Whisper audio transcription, PDF/image OCR).",
+      "author": "Omega Scripts VIP",
+      "github": "https://github.com/ommega666-lgtm/omega-x402-suite",
+      "endpoint": "https://x402.omegascriptsvip.com",
+      "listingType": "live",
+      "trialSupported": true,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x1f4EE77D40AF1bb7b2B88AEBB34dE41048623E59"
+      },
+      "tools": [
+        {
+          "name": "scan",
+          "description": "Multi-chain EVM/Solana anti-rug & honeypot security JSON report ($0.10 USDC on Base via x402).",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "domain",
+          "description": "SSL, RDAP domain age, and crypto phishing risk audit ($0.02 USDC on Base via x402).",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "wallet",
+          "description": "Base wallet ETH/USDC balances, tx count, and contract check ($0.03 USDC on Base via x402).",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "audit_code",
+          "description": "Static security audit for Solidity, Python, and JavaScript ($0.08 USDC on Base via x402).",
+          "priceUsdt": 0.08
+        },
+        {
+          "name": "scrape",
+          "description": "Headless Chromium clean URL-to-Markdown extractor ($0.04 USDC on Base via x402).",
+          "priceUsdt": 0.04
+        },
+        {
+          "name": "card",
+          "description": "High-resolution PNG anti-rug visual summary card ($0.25 USDC on Base via x402).",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "transcribe",
+          "description": "GPU-accelerated Whisper audio transcription with timestamps ($0.10 USDC on Base via x402).",
+          "priceUsdt": 0.1
+        },
+        {
+          "name": "ocr",
+          "description": "PDF and image OCR to structured Markdown/JSON ($0.08 USDC on Base via x402).",
+          "priceUsdt": 0.08
+        }
+      ],
+      "tags": [
+        "x402",
+        "base",
+        "usdc",
+        "crypto-security",
+        "mcp"
+      ],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "synthex-forge-paid-agent-services",
+      "name": "Synthex Forge — paid agent services",
+      "tagline": "8 paid agent tools on one MCP endpoint: read a page, verify an email, score a token, test a claim",
+      "description": "Synthex Forge sells per-call agent primitives in USDC on Base via x402 — no account or key. Each tool answers HTTP 402 with the exact price and settles on-chain. web_read: public page to clean markdown, $0.002. verify_email: deliverability by syntax, MX and disposable-domain rules, $0.002. base_token_safety: Base token risk score, $0.01. evaluate_statistical_significance: sign-flip permutation test, $0.05. scan_prompt_injection: $0.50. get_budget_preflight: $0.25. verify_mcp_uptime: $0.25. evaluate_mcp_tool_definition: $0.15. Full catalogue: 191 paid routes, 223 MCP tools at /mcp/all.",
+      "author": "Synthex Forge",
+      "github": "https://github.com/hermeschoosenone-debug/synthex-mcp-server",
+      "endpoint": "https://x402.synthexforge.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x0c121d7857eaa264A3E7D883D1496658f6E74647"
+      },
+      "tools": [
+        {
+          "name": "evaluate_mcp_tool_definition",
+          "description": "A rubric-scored judgement of a model response, signed and dated — evaluation you can re-check rather than re-argue. Grade ONE caller-supplied response pair and return a signed grade. Returns",
+          "priceUsdt": 0.15
+        },
+        {
+          "name": "verify_mcp_uptime",
+          "description": "Independent uptime confirmation tied to a settled receipt — proof of service that a self-report cannot manufacture. Score ONE uptime-canary probe for an x402 service and return a signed uptime",
+          "priceUsdt": 0.25
+        },
+        {
+          "name": "web_read",
+          "description": "Web page to markdown: fetches one public URL and returns its main text as clean markdown with title, canonical URL, language, publish date and outbound links. For reading a page found by search; no",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "verify_email",
+          "description": "Email verification: checks whether an address can receive mail (syntax, MX records, disposable domain, role address, typo suggestion) and returns deliverable, risky or undeliverable. For list",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "base_token_safety",
+          "description": "Is this Base token risky to buy? Returns a low/medium/high risk level with reasons from public chain data: verified source, proxy, owner mint/pause/blacklist/fee powers, top-10 holder share",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "evaluate_statistical_significance",
+          "description": "Is this return stream distinguishable from noise? Seeded sign-flip permutation test. Return ONE signed, dated significance test. Returns `adjusted_p`, `alpha`, `as_of`, `canonicalization`",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "scan_prompt_injection",
+          "description": "Detect instruction injection in text an agent will read. Detect instruction injection in a prompt, tool descriptions or tool results. Costs $0.5 USDC per call, paid with x402 on eip155:8453 (payTo",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "get_budget_preflight",
+          "description": "Whether this call fits the budget, BEFORE you spend — turns a surprise overage into a decision you can make in advance. Evaluate ONE proposed spend against a caller-supplied budget policy and return",
+          "priceUsdt": 0.25
+        }
+      ],
+      "tags": [
+        "x402",
+        "mcp",
+        "agent-tools",
+        "web-scraping",
+        "email-verification",
+        "crypto-safety",
+        "statistics",
+        "security"
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "x402-web-intel",
+      "name": "x402 Web Intel & SEO",
+      "tagline": "Crypto prices, scraping, DNS, SEO, AI-search & fix-pack agent from $0.002 USDC",
+      "description": "Pay-per-call Streamable HTTP MCP server on Base Mainnet USDC via x402 v2 (settle-after-success). Exposes 11 read-only web intelligence tools starting at $0.002: real-time crypto token prices, fast URL-to-Markdown scraping, DNS/SPF/DMARC security, weather and AQI, 10-point SEO and /llms.txt audits, company enrichment, whole-job SEO+security fix-pack agent, and e-commerce break-even ladders.",
+      "author": "thanvantuan",
+      "github": "https://github.com/thanvantuan/x402-web-intel-mcp",
+      "endpoint": "https://radar-day-gia.radardaygia.workers.dev/paid",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x884b73DF4797C1D4D738b1eAeca17a26157aA32D"
+      },
+      "tools": [
+        {
+          "name": "crypto_token_intel",
+          "description": "Real-time crypto token prices, 24h % change, and confidence via DeFiLlama",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "scrape_fast",
+          "description": "Fast URL-to-Markdown extractor with OpenGraph and JSON-LD (up to 12k chars)",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "dns_fast",
+          "description": "Fast DNS lookup, SPF/DMARC email posture, and HSTS/CSP header check",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "weather_forecast",
+          "description": "Live weather, 7-day forecast, and air quality index via Open-Meteo",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "web_scrape_markdown",
+          "description": "Full web page to Markdown extractor with OpenGraph and JSON-LD",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "dns_email_security",
+          "description": "DNS records, SPF/DMARC posture, and HSTS/CSP header audit",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "seo_audit_fast",
+          "description": "10-point Technical SEO and /llms.txt AI-search scorecard",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "company_enrich",
+          "description": "Public domain firmographics, tech stack, socials, DNS/MX, and AI-search readiness",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "website_fix_pack_agent",
+          "description": "Whole-job SEO, /llms.txt, DNS/SPF/DMARC audit plus 5-file fix pack",
+          "priceUsdt": 0.03
+        },
+        {
+          "name": "ecommerce_break_even",
+          "description": "Marketplace fee, 1.5% ND117 tax, and 0-25% margin pricing ladder JSON",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "seo_fix_pack",
+          "description": "Full 10-point SEO audit plus 5 generated robots/sitemap/llms/JSON-LD files",
+          "priceUsdt": 0.1
+        }
+      ],
+      "tags": [
+        "crypto",
+        "seo",
+        "web-scraping",
+        "dns",
+        "security",
+        "enrichment",
+        "weather",
+        "data"
+      ],
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "honest-polygon",
+      "name": "Honest Polygon",
+      "tagline": "Honest backtests of crypto trading ideas, pay per check",
+      "description": "One honest backtest of a trading idea on crypto price history (1h, 4h or 1D candles). Returns the verdict against buy-and-hold, the t-statistic and the significance bar, which rises with every test to guard against overfitting. Educational, no trading advice. Pay per call in USDC on Base via x402, no signup; $3 for coins outside the 30 main ones; volume discounts per wallet. The free catalog tool lists idea keys and parameters.",
+      "author": "dminovikof-png",
+      "github": "https://github.com/dminovikof-png/polygon-showcase",
+      "endpoint": "https://mcp.consigliere.biz/x402",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x01Bd288FEA942ACA9ce0B18C0e682e07a4773bB5"
+      },
+      "tools": [
+        {
+          "name": "test",
+          "description": "One honest backtest: verdict, t-statistic, significance bar",
+          "priceUsdt": 1
+        }
+      ],
+      "tags": [
+        "backtest",
+        "trading",
+        "crypto",
+        "quant",
+        "education"
+      ],
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "caliper-hub",
+      "name": "Caliper Hub",
+      "tagline": "35 pay-per-call DNS, web, verification, finance, crypto, and security tools via x402 on Base",
+      "description": "Caliper Hub exposes 35 deterministic x402 v2 tools over HTTP and Streamable HTTP MCP (/mcp) settled in USDC on Base mainnet ($0.001-$0.05/call, no API keys, failed lookups not settled). Includes RDAP/DNS/email-auth audits, web-to-Markdown, HTML table extraction, SEO/sitemap checks, IBAN/LEI/EU VAT verification, ECB FX rates, SEC EDGAR filings and 5-year XBRL facts, DeFiLlama TVL/yields/token prices, EVM gas/ABI/receipt checks, x402 preflight validation, OSV package CVE audits, arXiv, Hacker News, FDA recalls, and weather.",
+      "author": "Caliper",
+      "github": "https://github.com/caliper-io",
+      "endpoint": "https://caliper-hub.caliper-io.workers.dev",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "solana",
+        "arbitrum",
+        "polygon"
+      ],
+      "payTo": {
+        "base": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55",
+        "solana": "EJDkSTiJK87R5LvSEx1BvqJAtt2poAJwNCvexhaKMDoA",
+        "arbitrum": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55",
+        "polygon": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55"
+      },
+      "tools": [
+        {
+          "name": "dnsRdap",
+          "description": "RDAP domain registration, registrar, expiry, nameservers, and DNSSEC status.",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "webMarkdown",
+          "description": "Convert any public web page to clean Markdown with metadata and word count.",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "verifyEuVat",
+          "description": "Official European Commission VIES EU VAT number verification.",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "secCompany",
+          "description": "SEC EDGAR public company profile and recent 10-K, 10-Q, 8-K, and Form 4 filings.",
+          "priceUsdt": 0.003
+        },
+        {
+          "name": "securityPkg",
+          "description": "Open-source package CVE (OSV), license, deprecation, and risk score for npm, PyPI, and crates.io.",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "evmGas",
+          "description": "Block-cited EIP-1559 base fee and 10th/50th/90th/99th priority-fee percentiles.",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "x402Preflight",
+          "description": "Passive x402 pre-payment safety preflight validator inspecting 402 headers, accepts, and payTo.",
+          "priceUsdt": 0.001
+        },
+        {
+          "name": "agentSiteAudit",
+          "description": "Combined website security headers, SEO, tech stack, SPF/DMARC email auth, and crawler audit.",
+          "priceUsdt": 0.05
+        }
+      ],
+      "tags": [
+        "x402",
+        "base",
+        "usdc",
+        "dns",
+        "sec-edgar",
+        "security",
+        "defi",
+        "mcp"
+      ],
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "fetchdelta",
+      "name": "FetchDelta",
+      "tagline": "GPU rental costs, hourly weather forecasts, public page changes and x402 market data",
+      "description": "Compare GPU workloads and weekly rates, find weather windows, read static pages, check agent directory records or compare x402 services. Use the free previews first to check coverage and pin the edition or content hash. Each paid call is priced in USDC on Base.",
+      "author": "FetchDelta",
+      "github": "https://github.com/henrihallik/fetchdelta-client",
+      "endpoint": "https://fetchdelta.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x788aa4A08da3025c5b5a68BE80752CA244E73158"
+      },
+      "tools": [
+        {
+          "name": "gpu_prices",
+          "description": "Compare GPU rental prices by model, count, hours and single-node placement. Reports whole billed units, not availability or reservations. Check preview_gpu first.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "gpu_series",
+          "description": "Get weekly GPU price history for one model family as JSON, including spot discounts and reservation comparisons where available.",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "weather",
+          "description": "Get a 48-hour weather forecast and seven daily summaries by city, coordinates or station. Check forecast windows for wind, temperature and rain. Not observations.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "resolve",
+          "description": "Convert one public web page to Markdown and extract HTML tables, with a signed response hash. Static pages only. Use preview_page first.",
+          "priceUsdt": 0.002
+        },
+        {
+          "name": "diff",
+          "description": "Compare one public page to the last shared snapshot. The first call sets a baseline. Use sinceSha256 to require a change from a known baseline.",
+          "priceUsdt": 0.004
+        },
+        {
+          "name": "pricing_snapshot",
+          "description": "Extract price mentions and table evidence from one to five public pricing pages. Check the sample and evidence hash for each page first.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "x402_scout",
+          "description": "Compare category benchmarks and up to ten x402 services, or inspect a listed seller's Base USDC activity. Transfers are not verified sales.",
+          "priceUsdt": 0.05
+        },
+        {
+          "name": "x402_market",
+          "description": "Rank qualifying x402 services by market activity, with category price ranges and payer concentration. Check the date and coverage in preview_market.",
+          "priceUsdt": 0.5
+        },
+        {
+          "name": "data_qa",
+          "description": "Compare one public agent directory record to its A2A and MCP cards. Reports differences, unknowns and evidence, not identity or uptime. Check coverage in preview_data_qa.",
+          "priceUsdt": 0.1
+        }
+      ],
+      "tags": [
+        "gpu",
+        "weather",
+        "markdown",
+        "pricing",
+        "monitoring",
+        "agent-cards",
+        "x402",
+        "data"
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "apikami-mcp",
+      "name": "APIKami 30-Tool Intelligence MCP",
+      "tagline": "30 official-source B2B, SEC, CVE, GovCon, FDA, DeFi & AI MCP tools with SHA-256 hashes and zero PII.",
+      "description": "Cloudflare Worker Streamable HTTP MCP server exposing our top 30 deterministic, PII-redacted public intelligence tools across B2B/SEC/FX, CVE/DevSecOps, GovCon/FDA, and AI/Research. Accepts x402 USDC micropayments on Base and Solana via PayAI.",
+      "author": "XYZyrAI",
+      "github": "https://github.com/XYZyrAI/apikami-mcp-n8n-workflows",
+      "endpoint": "https://api.apikami.com/x402",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0x4dCE9175274e1188b762aEE16b3206Db8aF59e68",
+        "solana": "86eGFadh1MvmiGLSnGCHarEE7MxANL3ezcEHJgGPE5HW"
+      },
+      "tools": [
+        {
+          "name": "multi-ats-hiring-signals",
+          "description": "Queries Greenhouse, Lever, and Ashby public APIs for hiring velocity, department breakdowns, tech-stack tags, salary medians, and job postings.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "public-tenders-grants-radar",
+          "description": "Unifies EU TED v3 tenders and US Grants.gov opportunities with normalized deadlines, urgency bands, budgets, relevance scores, and SHA-256 hashes.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "sec-form-d-funding-radar",
+          "description": "Queries SEC EDGAR EFTS Form D / D/A filings with optional primary_doc.xml enrichment. Strips executive names, addresses, phones, and signatures.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "ai-pricing-changelog-extractor",
+          "description": "Lightweight zero-DOM extractor for SaaS pricing mentions, JSON-LD offers, RSS/Atom or HTML changelogs, headings, and /llms.txt indexes.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "wp-plugin-intel-signals",
+          "description": "Queries the official WordPress.org Plugin Info API v1.2 for install bases, ratings, support resolution, staleness signals, and changelogs.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "sec-8k-material-events-radar",
+          "description": "Tracks SEC EDGAR Form 8-K and 8-K/A material events (M&A, Item 1.05 cyber incidents, earnings, exec changes) via EFTS with PII scrubbing.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "usaspending-federal-awards-radar",
+          "description": "Queries USAspending.gov v2 for federal contracts, grants, IDVs, and loans with agency, recipient, amount, NAICS/PSC codes, and SHA-256 hashes.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "oss-supply-chain-cve-radar",
+          "description": "Audits npm, PyPI, Go, Maven, Cargo, Packagist, and OSS packages via OSV.dev batch API with CVSS v3 scoring and fixed versions.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "mcp-registry-directory-intel",
+          "description": "Indexes servers, packages, transports, and environment metadata from the official Model Context Protocol Registry API.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "cisa-kev-threat-intel-radar",
+          "description": "Queries the official CISA Known Exploited Vulnerabilities (KEV) JSON catalog with keyword, vendor, ransomware-use, and recency filters.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "clinical-trials-sponsor-radar",
+          "description": "Queries ClinicalTrials.gov v2 for studies, phases, enrollments, site/country counts, and sponsor rollups with PII strictly stripped.",
+          "priceUsdt": 0.015
+        },
+        {
+          "name": "crtsh-ssl-subdomain-radar",
+          "description": "Discovers TLS certificates and DNS SAN subdomains from CT logs using CertSpotter as primary source with automatic crt.sh fallback.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "github-releases-changelog-radar",
+          "description": "Extracts structured releases, sanitized Markdown changelogs, pre-release flags, and asset downloads from the GitHub REST Releases API.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "fda-recalls-enforcement-radar",
+          "description": "Queries openFDA Enforcement API for Drug, Device, and Food recalls with Class I/II/III, status, firm, state, and date filters (zero PII).",
+          "priceUsdt": 0.015
+        },
+        {
+          "name": "huggingface-models-datasets-radar",
+          "description": "Tracks trending, most-downloaded, and recently updated open models and datasets from the official Hugging Face Hub API.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "pypi-package-health-intel",
+          "description": "Fetches Python package version, release cadence, license, Python compat, yanked status, and downloads from PyPI and pypistats.org.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "open-vsx-extension-intel",
+          "description": "Queries the Eclipse Open VSX Registry API for VS Code-compatible extension downloads, ratings, verification status, and licensing.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "rdap-domain-whois-intel",
+          "description": "Queries IANA/rdap.org RDAP JSON for registrar, dates, nameservers, EPP statuses, and DNSSEC signing with all registrant PII stripped.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "crates-io-rust-ecosystem-intel",
+          "description": "Searches or inspects Rust crates via the crates.io REST API with download totals, recent downloads, latest versions, and repo links.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "nvd-cve-vulnerability-feed",
+          "description": "Queries the official NIST NVD REST API v2.0 for CVEs, CVSS v4/v3/v2 scores, CWEs, and safe reference URLs.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "federal-register-policy-radar",
+          "description": "Queries the US Federal Register v1 API for rules, notices, and presidential docs with agencies, CFR citations, dockets, and deadlines.",
+          "priceUsdt": 0.015
+        },
+        {
+          "name": "gleif-lei-entity-radar",
+          "description": "Searches verified corporate LEIs, jurisdiction, entity status, BIC codes, and renewal dates via GLEIF v1 without street addresses.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "hackernews-startup-intent-radar",
+          "description": "Monitors Show HN, Ask HN, Launch HN, and startup stories via the official HN Algolia Search API with PII scrubbing.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "npm-package-health-intel",
+          "description": "Analyzes npm packages for latest version, staleness, deprecation, TypeScript types, maintainer count (zero PII), and monthly downloads.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "ecb-fx-rates-volatility-api",
+          "description": "Fetches daily ECB reference FX rates via Frankfurter v1 and computes min, max, avg, % change, and annualized log-return volatility.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "cloud-status-outage-radar",
+          "description": "Checks live status, degraded components, and incidents across Cloudflare, GitHub, Datadog, Vercel, Atlassian, or custom Statuspage hosts.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "defillama-protocol-tvl-radar",
+          "description": "Tracks DeFi protocol and blockchain TVL, 1d/7d momentum, and mcap/TVL ratios from the official DeFiLlama public REST API.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "remote-tech-jobs-radar",
+          "description": "Aggregates remote engineering and tech roles from Remotive and Arbeitnow public JSON APIs with HTML stripping and PII redaction.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "arxiv-ai-research-radar",
+          "description": "Streams recent preprints from the official arXiv Atom API with lightweight XML parsing, PDF/abs links, authors, and categories.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "pubmed-biomed-literature-radar",
+          "description": "Queries NCBI E-utilities esearch + esummary JSON endpoints for peer-reviewed biomedical articles, PMIDs, DOIs, and journals.",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "data",
+        "b2b",
+        "security",
+        "sec-edgar",
+        "govcon",
+        "research",
+        "defi",
+        "mcp"
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "master-ai-labs-store",
+      "name": "Master AI Labs Store",
+      "tagline": "32 pay-per-call checks and lookups for agents, from 1 cent",
+      "description": "Web page reader, website, domain, DNS, email and security checks, token, transaction, contract, ENS and wallet lookups, exchange rates, company and SEC reports, package safety, weather and VIN. Pay USDC per call on Base or Solana, no account. A call that cannot answer is not charged.",
+      "author": "Master AI Labs",
+      "github": "https://github.com/masterailabs/agentic-store",
+      "endpoint": "https://masterailabs.com/api",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base",
+        "solana"
+      ],
+      "payTo": {
+        "base": "0x389e5B14F288b4947bD4247Af944F1994611720d",
+        "solana": "61fEHQUP2HNGNRznkgToWz81SU3GGJKXL2pbFSRF7LNS"
+      },
+      "tools": [
+        {
+          "name": "run_paid_tool",
+          "description": "Runs any of the 32 tools by name; list_paid_tools (free) shows each price and its arguments (from $0.01)",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "web",
+        "domain",
+        "security",
+        "onchain",
+        "data"
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "agentguard-alpha402",
+      "name": "AgentGuard Alpha402",
+      "tagline": "Live Polymarket spread radar and multi-chain EVM token safety checks via x402",
+      "description": "Stateless Streamable HTTP MCP server exposing live Polymarket top-volume implied probabilities and >=80% favorite spreads, plus multi-chain GoPlus and DexScreener token honeypot, tax, and liquidity safety audits. Pay $0.01 per call in Base USDC via x402 v2 with zero signup, plus free pre-trade Net EV and drawdown risk tools.",
+      "author": "cjc-0",
+      "github": "https://github.com/cjc-0/alpha402-agent",
+      "endpoint": "https://api.windleaf.eu.cc",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0xa6BC9805C9D6Cec7C08554eDD479c4AB2Ad9bFF3"
+      },
+      "tools": [
+        {
+          "name": "live_prediction_spreads",
+          "description": "Live Polymarket top-volume markets, implied probabilities, and >=80% favorite spread radar.",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "token_safety_check",
+          "description": "Multi-chain GoPlus and DexScreener honeypot, tax, and liquidity safety audit for EVM tokens.",
+          "priceUsdt": 0.01
+        }
+      ],
+      "tags": [
+        "x402",
+        "base",
+        "usdc",
+        "crypto",
+        "security",
+        "prediction-markets",
+        "defi",
+        "mcp"
+      ],
+      "addedAt": "2026-12-23"
+    },
+    {
+      "id": "magent",
+      "name": "Magent",
+      "tagline": "Cited clinical calculators and medical code lookup (ICD-10-CM, RxNorm, LOINC), paid per call via x402 on Base",
+      "description": "Streamable HTTP MCP server for AI agents with 844 tools: 842 cited clinical calculators using deterministic published-formula arithmetic, plus code-search and code-lookup for ICD-10-CM, RxNorm, and LOINC. Each result returns the published source citation. $0.005 per tool call in USDC on Base via x402; initialize and tools/list are free. Not a medical device. The 30 main tools are listed here; tools/list returns the full catalog.",
+      "author": "Magent",
+      "github": "https://github.com/Marciola/magent-mcp",
+      "endpoint": "https://magentlab.com",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x836Be278f1739fB4308091cD1852F7971Bc19Ee2"
+      },
+      "tools": [
+        {
+          "name": "egfr",
+          "description": "Returns CKD-EPI 2021 race-free creatinine eGFR in mL/min/1.73 m² (Inker 2021).",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "crcl",
+          "description": "Returns Cockcroft–Gault creatinine clearance in mL/min from total body weight.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "mdrd",
+          "description": "IDMS 4-variable MDRD eGFR (Levey 2006) from standardized creatinine, adult age, sex, and caller-assigned Black.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "bmi",
+          "description": "Body-mass index from height and weight (Keys/Quetelet). Use for GLP-1 and bariatric prior-auth arithmetic. Deterministic published index with citation; not a diagnosis.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "bsa",
+          "description": "Returns body surface area (m²) from height and weight (Mosteller).",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "cha2ds2-vasc",
+          "description": "Returns Lip 2010 CHA2DS2-VASc from discrete clinical flags.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "has-bled",
+          "description": "HAS-BLED score from discrete clinical flags. Use for bleeding-risk arithmetic in atrial fibrillation. Deterministic published score with citation.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "meld",
+          "description": "Kamath 2001 model for end-stage liver disease (MELD) from creatinine, bilirubin, INR, and etiology. meld = round(3.8*ln(bilirubin_mg_dL) + 11.2*ln(INR) + 9.6*ln(creatinine_mg_dL) + 6.4*etiology).",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "meld-na",
+          "description": "Returns the OPTN/UNOS 2016 MELD-Na score from labs, sodium, and dialysis.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "child-pugh",
+          "description": "Child-Pugh cirrhosis severity from bilirubin, albumin, INR, caller-assigned encephalopathy, and ascites.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "curb65",
+          "description": "CURB-65 pneumonia severity from age and discrete clinical flags. Deterministic published score with citation; not a treatment recommendation.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "wells-pe",
+          "description": "Wells pulmonary-embolism probability from discrete clinical flags. Returns three-tier and two-tier bands. Deterministic published score with citation; not a diagnosis.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "wells-dvt",
+          "description": "Wells deep-vein thrombosis probability from discrete clinical flags. Returns three-tier and two-tier bands. Deterministic published score with citation; not a diagnosis.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "perc",
+          "description": "Eight-factor pulmonary embolism rule-out criteria (Kline 2004).",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "heart",
+          "description": "HEART score for emergency chest pain from age and caller-assigned history, ECG, risk factors, and troponin (each 0-2, max 10). Bands 0-3, 4-6, and 7-10 from Six 2008.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "qsofa",
+          "description": "qSOFA (Seymour 2016): respiratory rate >=22, caller-assigned altered mentation, and systolic BP <=100 mm Hg; max 3.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "sofa",
+          "description": "SOFA score (Vincent 1996) across six organ systems, max 24.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "gcs",
+          "description": "Glasgow Coma Scale from eye, verbal, and motor integers. edition=1974 (motor 1-5, max 14) or edition=1976 (motor 1-6, max 15) is required; magent does not pick one.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "nihss",
+          "description": "Brott 1989 NIH stroke scale: 15 caller-assigned exam integers including pupillary response (0-2) and plantar reflex (0-3), with weaker-limb motor arm (0-4) and motor leg (0-3). Sum 0-37.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "apgar",
+          "description": "Apgar score from five 0-2 newborn signs (appearance, pulse, grimace, activity, respiration). Deterministic published score with citation; not a diagnosis.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "news2",
+          "description": "NEWS2 early warning score (RCP 2017) from respiratory rate, SpO2, oxygen, temperature, systolic BP, heart rate, and consciousness.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "qtc",
+          "description": "Heart-rate-corrected QT (Bazett or Fridericia). formula is required; magent does not pick one silently. Deterministic published correction with citation.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "anion-gap",
+          "description": "Serum anion gap from sodium, chloride, and bicarbonate, with or without potassium. formula=without_k or formula=with_k is required; magent does not pick one.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "corrected-calcium",
+          "description": "Albumin-corrected calcium using the simplified Payne form.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "fena",
+          "description": "Fractional excretion of sodium (FENa) from plasma and urine sodium and creatinine. Espinel 1976 oliguric ARF strata. Deterministic published formula with citation; not a diagnosis.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "ascvd-pce",
+          "description": "Goff 2013 ACC/AHA pooled-cohort 10-year hard ASCVD risk percent for age 40-79.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "fib4",
+          "description": "Returns the Sterling 2006 FIB-4 index from age, AST, ALT, and platelets.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "grace",
+          "description": "In-hospital GRACE 1.0 score (Granger 2003) from age, vitals, creatinine, Killip class, and ECG findings.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "code-search",
+          "description": "Maps a natural-language phrase to a current RxNorm, ICD-10-CM, or LOINC code.",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "code-lookup",
+          "description": "Looks up a current RxNorm, ICD-10-CM, or LOINC preferred term by exact code.",
+          "priceUsdt": 0.005
+        }
+      ],
+      "tags": [
+        "mcp",
+        "x402",
+        "base",
+        "usdc",
+        "pay-per-call",
+        "research",
+        "data",
+        "search"
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "korea-legal-records",
+      "name": "Korea Legal Records",
+      "tagline": "Official Korean court precedents, Constitutional Court decisions and citation checks, per call.",
+      "description": "Official Korean case law from the National Law Information Center (law.go.kr): search and full text of court precedents (판례), Constitutional Court decisions (헌재결정례) and Ministry of Government Legislation interpretations (법령해석례), current statute articles in Korean, official English statute translations, and verification of Korean legal citations (case numbers and statute articles) to catch hallucinated references. Pay per call with USDC on Base via x402. Failed lookups are not charged.",
+      "author": "Autolinkfa",
+      "github": "https://korea-legal-records.sbae36175.workers.dev",
+      "endpoint": "https://korea-legal-records.sbae36175.workers.dev",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x74B257116FaA06d216FFF2d7F2884Ea9087C666D"
+      },
+      "tools": [
+        {
+          "name": "verify_citations",
+          "description": "Check Korean case numbers, Constitutional Court cases and statute articles exist; returns official text",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "search_precedents",
+          "description": "Search Korean court precedents by keyword or case number",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "get_precedent",
+          "description": "Full text of one Korean court precedent",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "search_constitutional_decisions",
+          "description": "Search Constitutional Court of Korea decisions",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "get_constitutional_decision",
+          "description": "Full text of one Constitutional Court decision",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "search_interpretations",
+          "description": "Search official statutory interpretations (법령해석례)",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "get_interpretation",
+          "description": "One official statutory interpretation: question, answer, reasoning",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "get_english_statute",
+          "description": "Official English translation of a Korean statute or article",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "search_statutes",
+          "description": "Search current Korean statutes by name",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "get_statute_article",
+          "description": "Current Korean text of one statute article",
+          "priceUsdt": 0.005
+        }
+      ],
+      "tags": [
+        "korea",
+        "legal",
+        "case-law",
+        "precedent",
+        "citation-verification"
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "kimchi-arb-api",
+      "name": "Kimchi & Perp Arb API",
+      "tagline": "Live Korea kimchi premium and cross-exchange perp funding arbitrage, per call.",
+      "description": "Live Korea kimchi premium for 200+ coins (Upbit and Bithumb KRW vs Coinbase and Hyperliquid USD at the live USD/KRW rate, plus the tether USDT-KRW premium) and a cross-exchange perpetual funding-rate and basis arbitrage scanner across Hyperliquid, OKX and MEXC (funding APR, interval, mark/index basis, open interest, best long/short venue pair). Ranked top arbitrage signals in one call. Read live from public exchange APIs; pay per call with USDC on Base via x402. Upstream failures and unknown symbols are not charged.",
+      "author": "Autolinkfa",
+      "github": "https://kimchi-arb-api.sbae36175.workers.dev",
+      "endpoint": "https://kimchi-arb-api.sbae36175.workers.dev",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x74B257116FaA06d216FFF2d7F2884Ea9087C666D"
+      },
+      "tools": [
+        {
+          "name": "get_top_arbitrage_signals",
+          "description": "Ranked live kimchi premium dislocations and funding-carry spreads",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "scan_funding_arbitrage",
+          "description": "Every coin on 2+ of Hyperliquid, OKX, MEXC ranked by funding APR spread",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "scan_kimchi_premium_all",
+          "description": "Kimchi premium for every KRW-listed coin on Upbit and Bithumb",
+          "priceUsdt": 0.01
+        },
+        {
+          "name": "get_kimchi_premium",
+          "description": "Kimchi premium, tether premium and Upbit-Bithumb spread for chosen coins",
+          "priceUsdt": 0.005
+        },
+        {
+          "name": "get_funding_rates",
+          "description": "Funding rate, APR, basis and open interest per venue for chosen coins",
+          "priceUsdt": 0.005
+        }
+      ],
+      "tags": [
+        "crypto",
+        "arbitrage",
+        "kimchi-premium",
+        "funding-rate",
+        "perpetuals",
+        "korea"
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "prosperoai",
+      "name": "ProsperoAI",
+      "tagline": "Prospero B2B & E-Commerce Intelligence MCP",
+      "description": "Pay-per-call x402 v2 MCP server on Base Mainnet serving open-license B2B company dossiers (tech stack, buying triggers, hiring, MX provider, AI provenance), timestamped buying signals, 42k+ tracked e-commerce SKUs, and 19-day price & stock history shards directly from Cloudflare D1 and R2. Zero charge on 404 or validation errors.",
+      "author": "Prosp",
+      "github": "https://github.com/Prospero1",
+      "endpoint": "https://b2b-x402-worker.prosperoai.workers.dev",
+      "listingType": "live",
+      "trialSupported": false,
+      "chains": [
+        "base"
+      ],
+      "payTo": {
+        "base": "0x3DEA365352A7f745a945Da4519083562b8aAB050"
+      },
+      "tools": [
+        {
+          "name": "lookup_company",
+          "description": "Compact B2B company dossier by domain root (tech stack, buying triggers, hiring count, domain MX provider, AI provenance, license). Zero charge on 404.",
+          "priceUsdt": 0.012
+        },
+        {
+          "name": "get_ecommerce_store",
+          "description": "E-commerce storefront analytics and 19-day price dynamics (SKU count, in-stock ratio, discounts, volatility, stockouts).",
+          "priceUsdt": 0.012
+        },
+        {
+          "name": "list_buying_signals",
+          "description": "Query up to 25 timestamped B2B buying and change signals (launches, tech adoptions, hiring, price drops, stock changes).",
+          "priceUsdt": 0.015
+        },
+        {
+          "name": "get_product_price_history",
+          "description": "Multi-week historical price and stock time-series across 195 tracked e-commerce stores from Cloudflare R2 shards.",
+          "priceUsdt": 0.015
+        },
+        {
+          "name": "search_ecommerce_products",
+          "description": "Search up to 25 tracked e-commerce SKUs by store, country, category, stock status, min_discount, or keyword.",
+          "priceUsdt": 0.02
+        },
+        {
+          "name": "search_companies",
+          "description": "Filter up to 25 open-license B2B companies by country, sector, category, business_model, tech stack, has_email, or min_intent.",
+          "priceUsdt": 0.02
+        }
+      ],
+      "tags": [
+        "data",
+        "b2b",
+        "ecommerce",
+        "web"
+      ],
+      "addedAt": "2026-12-26"
     }
-  ],
-  "tags": [
-    "data",
-    "b2b",
-    "ecommerce",
-    "web"
-  ],
-  "addedAt": "2026-12-26"
+  ]
 }
